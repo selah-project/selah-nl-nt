@@ -1,0 +1,388 @@
+{:lang :nl,
+ :book :1-corinthians,
+ :chapter 6,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τολμᾷ" "waagt"]
+   ["τις" "iemand"]
+   ["ὑμῶν" "van jullie"]
+   ["πρᾶγμα" "zaak"]
+   ["ἔχων" "hebbende"]
+   ["πρὸς" "tegen"]
+   ["τὸν" "de"]
+   ["ἕτερον" "andere"]
+   ["κρίνεσθαι" "geoordeeld te worden"]
+   ["ἐπὶ" "bij"]
+   ["τῶν" "de"]
+   ["ἀδίκων," "onrechtvaardigen"]
+   ["καὶ" "en"]
+   ["οὐχὶ" "immers niet"]
+   ["ἐπὶ" "bij"]
+   ["τῶν" "de"]
+   ["ἁγίων;" "heiligen"]],
+  2
+  [["ἢ" "of"]
+   ["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["οἱ" "de"]
+   ["ἅγιοι" "heiligen"]
+   ["τὸν" "de"]
+   ["κόσμον" "wereld"]
+   ["κρινοῦσιν;" "zullen oordelen"]
+   ["καὶ" "en"]
+   ["εἰ" "als"]
+   ["ἐν" "in"]
+   ["ὑμῖν" "jullie"]
+   ["κρίνεται" "wordt geoordeeld"]
+   ["ὁ" "de"]
+   ["κόσμος," "wereld"]
+   ["ἀνάξιοί" "onwaardig"]
+   ["ἐστε" "zijn jullie"]
+   ["κριτηρίων" "van rechtbanken"]
+   ["ἐλαχίστων;" "de kleinste"]],
+  3
+  [["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["ἀγγέλους" "engelen"]
+   ["κρινοῦμεν," "zullen wij oordelen"]
+   ["μήτιγε" "laat staan dan"]
+   ["βιωτικά;" "alledaagse zaken"]],
+  4
+  [["βιωτικὰ" "alledaagse zaken"]
+   ["μὲν" "wel"]
+   ["οὖν" "dus"]
+   ["κριτήρια" "rechtzaken"]
+   ["ἐὰν" "als"]
+   ["ἔχητε," "jullie hebben"]
+   ["τοὺς" "de"]
+   ["ἐξουθενημένους" "verachte mensen"]
+   ["ἐν" "in"]
+   ["τῇ" "de"]
+   ["ἐκκλησίᾳ" "gemeente"]
+   ["τούτους" "dezen"]
+   ["καθίζετε;" "stelt jullie aan"]],
+  5
+  [["πρὸς" "tot"]
+   ["ἐντροπὴν" "beschaming"]
+   ["ὑμῖν" "jullie"]
+   ["λέγω." "zeg ik"]
+   ["οὕτως" "zo"]
+   ["οὐκ" "niet"]
+   ["ἔνι" "is er"]
+   ["ἐν" "onder"]
+   ["ὑμῖν" "jullie"]
+   ["οὐδεὶς" "niemand"]
+   ["σοφὸς" "wijs"]
+   ["ὃς" "die"]
+   ["δυνήσεται" "zal kunnen"]
+   ["διακρῖναι" "beslissen"]
+   ["ἀνὰ" "tussen"]
+   ["μέσον" "midden"]
+   ["τοῦ" "de"]
+   ["ἀδελφοῦ" "broeder"]
+   ["αὐτοῦ;" "van hem"]],
+  6
+  [["ἀλλὰ" "maar"]
+   ["ἀδελφὸς" "broeder"]
+   ["μετὰ" "tegen"]
+   ["ἀδελφοῦ" "broeder"]
+   ["κρίνεται," "wordt geoordeeld"]
+   ["καὶ" "en"]
+   ["τοῦτο" "dit"]
+   ["ἐπὶ" "voor"]
+   ["ἀπίστων;" "ongelovigen"]],
+  7
+  [["ἤδη" "al"]
+   ["μὲν" "wel"]
+   ["ὅλως" "geheel"]
+   ["ἥττημα" "nederlaag"]
+   ["ὑμῖν" "jullie"]
+   ["ἐστίν," "is het"]
+   ["ὅτι" "dat"]
+   ["κρίματα" "rechtszaken"]
+   ["ἔχετε" "hebben jullie"]
+   ["μεθ'" "met"]
+   ["ἑαυτῶν." "elkaar"]
+   ["διατί" "waarom"]
+   ["οὐχὶ" "niet liever"]
+   ["μᾶλλον" "eerder"]
+   ["ἀδικεῖσθε;" "laat jullie onrecht aandoen"]
+   ["διατί" "waarom"]
+   ["οὐχὶ" "niet liever"]
+   ["μᾶλλον" "eerder"]
+   ["ἀποστερεῖσθε;" "laat jullie benadelen"]],
+  8
+  [["ἀλλὰ" "maar"]
+   ["ὑμεῖς" "jullie"]
+   ["ἀδικεῖτε" "doen jullie onrecht"]
+   ["καὶ" "en"]
+   ["ἀποστερεῖτε," "benadelen jullie"]
+   ["καὶ" "en"]
+   ["τοῦτο" "dit"]
+   ["ἀδελφούς." "broeders"]],
+  9
+  [["ἢ" "of"]
+   ["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["ἄδικοι" "onrechtvaardigen"]
+   ["θεοῦ" "van God"]
+   ["βασιλείαν" "koninkrijk"]
+   ["οὐ" "niet"]
+   ["κληρονομήσουσιν;" "zullen beërven"]
+   ["μὴ" "niet"]
+   ["πλανᾶσθε·" "laat jullie misleiden"]
+   ["οὔτε" "noch"]
+   ["πόρνοι" "hoereerders"]
+   ["οὔτε" "noch"]
+   ["εἰδωλολάτραι" "afgodendienaars"]
+   ["οὔτε" "noch"]
+   ["μοιχοὶ" "echtbrekers"]
+   ["οὔτε" "noch"]
+   ["μαλακοὶ" "ontuchtigen"]
+   ["οὔτε" "noch"]
+   ["ἀρσενοκοῖται" "sodomieten"]],
+  10
+  [["οὔτε" "noch"]
+   ["κλέπται" "dieven"]
+   ["οὔτε" "noch"]
+   ["πλεονέκται," "geldgierigen"]
+   ["οὐ" "niet"]
+   ["μέθυσοι," "dronkaards"]
+   ["οὐ" "niet"]
+   ["λοίδοροι," "lasteraars"]
+   ["οὐχ" "niet"]
+   ["ἅρπαγες" "rovers"]
+   ["βασιλείαν" "koninkrijk"]
+   ["θεοῦ" "van God"]
+   ["κληρονομήσουσιν." "zullen beërven"]],
+  11
+  [["καὶ" "en"]
+   ["ταῦτά" "deze dingen"]
+   ["τινες" "sommigen"]
+   ["ἦτε·" "waren jullie"]
+   ["ἀλλὰ" "maar"]
+   ["ἀπελούσασθε," "jullie zijn gewassen"]
+   ["ἀλλὰ" "maar"]
+   ["ἡγιάσθητε," "jullie zijn geheiligd"]
+   ["ἀλλὰ" "maar"]
+   ["ἐδικαιώθητε" "jullie zijn gerechtvaardigd"]
+   ["ἐν" "in"]
+   ["τῷ" "de"]
+   ["ὀνόματι" "naam"]
+   ["τοῦ" "van de"]
+   ["κυρίου" "Heer"]
+   ["Ἰησοῦ" "Jezus"]
+   ["Χριστοῦ" "Christus"]
+   ["καὶ" "en"]
+   ["ἐν" "in"]
+   ["τῷ" "de"]
+   ["πνεύματι" "Geest"]
+   ["τοῦ" "van de"]
+   ["θεοῦ" "God"]
+   ["ἡμῶν." "onzer"]],
+  12
+  [["Πάντα" "alle dingen"]
+   ["μοι" "mij"]
+   ["ἔξεστιν," "is geoorloofd"]
+   ["ἀλλ'" "maar"]
+   ["οὐ" "niet"]
+   ["πάντα" "alle dingen"]
+   ["συμφέρει." "is nuttig"]
+   ["πάντα" "alle dingen"]
+   ["μοι" "mij"]
+   ["ἔξεστιν," "is geoorloofd"]
+   ["ἀλλ'" "maar"]
+   ["οὐκ" "niet"]
+   ["ἐγὼ" "ik"]
+   ["ἐξουσιασθήσομαι" "zal ik niet beheerst worden"]
+   ["ὑπό" "door"]
+   ["τινος." "iets"]],
+  13
+  [["τὰ" "de"]
+   ["βρώματα" "spijzen"]
+   ["τῇ" "de"]
+   ["κοιλίᾳ," "buik"]
+   ["καὶ" "en"]
+   ["ἡ" "de"]
+   ["κοιλία" "buik"]
+   ["τοῖς" "de"]
+   ["βρώμασιν·" "spijzen"]
+   ["ὁ" "de"]
+   ["δὲ" "maar"]
+   ["θεὸς" "God"]
+   ["καὶ" "en"]
+   ["ταύτην" "deze"]
+   ["καὶ" "en"]
+   ["ταῦτα" "deze dingen"]
+   ["καταργήσει." "zal nietig maken"]
+   ["τὸ" "het"]
+   ["δὲ" "maar"]
+   ["σῶμα" "lichaam"]
+   ["οὐ" "niet"]
+   ["τῇ" "de"]
+   ["πορνείᾳ" "hoererij"]
+   ["ἀλλὰ" "maar"]
+   ["τῷ" "de"]
+   ["κυρίῳ," "Heer"]
+   ["καὶ" "en"]
+   ["ὁ" "de"]
+   ["κύριος" "Heer"]
+   ["τῷ" "het"]
+   ["σώματι·" "lichaam"]],
+  14
+  [["ὁ" "de"]
+   ["δὲ" "en"]
+   ["θεὸς" "God"]
+   ["καὶ" "en"]
+   ["τὸν" "de"]
+   ["κύριον" "Heer"]
+   ["ἤγειρεν" "heeft opgewekt"]
+   ["καὶ" "en"]
+   ["ἡμᾶς" "ons"]
+   ["ἐξεγερεῖ" "zal opwekken"]
+   ["διὰ" "door"]
+   ["τῆς" "de"]
+   ["δυνάμεως" "kracht"]
+   ["αὐτοῦ." "van hem"]],
+  15
+  [["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["τὰ" "de"]
+   ["σώματα" "lichamen"]
+   ["ὑμῶν" "jullie"]
+   ["μέλη" "leden"]
+   ["Χριστοῦ" "van Christus"]
+   ["ἐστιν;" "zijn"]
+   ["ἄρας" "opnemende"]
+   ["οὖν" "dan"]
+   ["τὰ" "de"]
+   ["μέλη" "leden"]
+   ["τοῦ" "van de"]
+   ["Χριστοῦ" "Christus"]
+   ["ποιήσω" "zal ik maken"]
+   ["πόρνης" "van een hoer"]
+   ["μέλη;" "leden"]
+   ["μὴ" "moge het"]
+   ["γένοιτο." "niet geschieden"]],
+  16
+  [["ἢ" "of"]
+   ["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["ὁ" "die"]
+   ["κολλώμενος" "verenigd wordende"]
+   ["τῇ" "de"]
+   ["πόρνῃ" "hoer"]
+   ["ἓν" "één"]
+   ["σῶμά" "lichaam"]
+   ["ἐστιν;" "is"]
+   ["ἔσονται" "zullen zijn"]
+   ["γάρ," "want"]
+   ["φησίν," "zegt Hij"]
+   ["οἱ" "de"]
+   ["δύο" "twee"]
+   ["εἰς" "tot"]
+   ["σάρκα" "één vlees"]
+   ["μίαν." "één"]],
+  17
+  [["ὁ" "de"]
+   ["δὲ" "maar"]
+   ["κολλώμενος" "verenigd wordende"]
+   ["τῷ" "de"]
+   ["κυρίῳ" "Heer"]
+   ["ἓν" "één"]
+   ["πνεῦμά" "geest"]
+   ["ἐστιν." "is"]],
+  18
+  [["φεύγετε" "vlucht"]
+   ["τὴν" "de"]
+   ["πορνείαν·" "hoererij"]
+   ["πᾶν" "elke"]
+   ["ἁμάρτημα" "zonde"]
+   ["ὃ" "die"]
+   ["ἐὰν" "indien"]
+   ["ποιήσῃ" "iemand doet"]
+   ["ἄνθρωπος" "een mens"]
+   ["ἐκτὸς" "buiten"]
+   ["τοῦ" "het"]
+   ["σώματός" "lichaam"]
+   ["ἐστιν," "is"]
+   ["ὁ" "de"]
+   ["δὲ" "maar"]
+   ["πορνεύων" "die hoereert"]
+   ["εἰς" "tegen"]
+   ["τὸ" "het"]
+   ["ἴδιον" "eigen"]
+   ["σῶμα" "lichaam"]
+   ["ἁμαρτάνει." "zondigt"]],
+  19
+  [["ἢ" "of"]
+   ["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["τὸ" "het"]
+   ["σῶμα" "lichaam"]
+   ["ὑμῶν" "van jullie"]
+   ["ναὸς" "tempel"]
+   ["τοῦ" "van de"]
+   ["ἐν" "in"]
+   ["ὑμῖν" "jullie"]
+   ["ἁγίου" "heilige"]
+   ["πνεύματός" "Geest"]
+   ["ἐστιν," "is"]
+   ["οὗ" "die"]
+   ["ἔχετε" "jullie hebben"]
+   ["ἀπὸ" "van"]
+   ["θεοῦ," "God"]
+   ["καὶ" "en"]
+   ["οὐκ" "niet"]
+   ["ἐστὲ" "zijn jullie"]
+   ["ἑαυτῶν;" "van jezelf"]],
+  20
+  [["ἠγοράσθητε" "jullie zijn gekocht"]
+   ["γὰρ" "want"]
+   ["τιμῆς·" "voor een prijs"]
+   ["δοξάσατε" "verheerlijkt"]
+   ["δὴ" "dan"]
+   ["τὸν" "de"]
+   ["θεὸν" "God"]
+   ["ἐν" "in"]
+   ["τῷ" "het"]
+   ["σώματι" "lichaam"]
+   ["ὑμῶν." "van jullie"]]}}

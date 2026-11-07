@@ -1,0 +1,235 @@
+{:lang :nl,
+ :book :titus,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "71f466ebf4894531544dc2cda402a03734c707da89e7031764ca227aa24c1c65"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Σὺ" "jij"]
+   ["δὲ" "maar"]
+   ["λάλει" "spreek"]
+   ["ἃ" "wat"]
+   ["πρέπει" "past bij"]
+   ["τῇ" "de"]
+   ["ὑγιαινούσῃ" "gezonde"]
+   ["διδασκαλίᾳ." "leer"]],
+  2
+  [["πρεσβύτας" "oude mannen"]
+   ["νηφαλίους" "nuchter"]
+   ["εἶναι," "te zijn"]
+   ["σεμνούς," "eerbiedwaardig"]
+   ["σώφρονας," "bezadigd"]
+   ["ὑγιαίνοντας" "gezond"]
+   ["τῇ" "de"]
+   ["πίστει," "geloof"]
+   ["τῇ" "de"]
+   ["ἀγάπῃ," "liefde"]
+   ["τῇ" "de"]
+   ["ὑπομονῇ." "volharding"]],
+  3
+  [["πρεσβύτιδας" "oude vrouwen"]
+   ["ὡσαύτως" "evenzo"]
+   ["ἐν" "in"]
+   ["καταστήματι" "gedrag"]
+   ["ἱεροπρεπεῖς," "heilig waardig"]
+   ["μὴ" "niet"]
+   ["διαβόλους" "lasteraars"]
+   ["μὴ" "niet"]
+   ["οἴνῳ" "wijn"]
+   ["πολλῷ" "veel"]
+   ["δεδουλωμένας," "verslaafd"]
+   ["καλοδιδασκάλους," "goede leraressen"]],
+  4
+  [["ἵνα" "opdat"]
+   ["σωφρονίζωσιν" "zij onderrichten"]
+   ["τὰς" "de"]
+   ["νέας" "jonge vrouwen"]
+   ["φιλάνδρους" "mannenlievend"]
+   ["εἶναι," "te zijn"]
+   ["φιλοτέκνους," "kinderenlievend"]],
+  5
+  [["σώφρονας," "bezadigd"]
+   ["ἁγνάς," "zuiver"]
+   ["οἰκουργούς" "huiselijk"]
+   ["ἀγαθάς," "goed"]
+   ["ὑποτασσομένας" "onderdanig"]
+   ["τοῖς" "de"]
+   ["ἰδίοις" "eigen"]
+   ["ἀνδράσιν," "mannen"]
+   ["ἵνα" "opdat"]
+   ["μὴ" "niet"]
+   ["ὁ" "de"]
+   ["λόγος" "woord"]
+   ["τοῦ" "de"]
+   ["θεοῦ" "God"]
+   ["βλασφημῆται." "gelasterd wordt"]],
+  6
+  [["Τοὺς" "de"]
+   ["νεωτέρους" "jongere mannen"]
+   ["ὡσαύτως" "evenzo"]
+   ["παρακάλει" "vermaan"]
+   ["σωφρονεῖν" "bezadigd te zijn"]],
+  7
+  [["περὶ" "in"]
+   ["πάντα," "alles"]
+   ["σεαυτὸν" "jezelf"]
+   ["παρεχόμενος" "tonend"]
+   ["τύπον" "voorbeeld"]
+   ["καλῶν" "goede"]
+   ["ἔργων," "werken"]
+   ["ἐν" "in"]
+   ["τῇ" "de"]
+   ["διδασκαλίᾳ" "leer"]
+   ["ἀφθορίαν," "onvergankelijkheid"]
+   ["σεμνότητα," "waardigheid"]],
+  8
+  [["λόγον" "woord"]
+   ["ὑγιῆ" "gezond"]
+   ["ἀκατάγνωστον," "onberispelijk"]
+   ["ἵνα" "opdat"]
+   ["ὁ" "de"]
+   ["ἐξ" "uit"]
+   ["ἐναντίας" "tegenstander"]
+   ["ἐντραπῇ" "zich schaamt"]
+   ["μηδὲν" "niets"]
+   ["ἔχων" "hebbend"]
+   ["λέγειν" "te zeggen"]
+   ["περὶ" "over"]
+   ["ἡμῶν" "ons"]
+   ["φαῦλον." "kwaad"]],
+  9
+  [["Δούλους" "slaven"]
+   ["ἰδίοις" "eigen"]
+   ["δεσπόταις" "heren"]
+   ["ὑποτάσσεσθαι" "onderdanig te zijn"]
+   ["ἐν" "in"]
+   ["πᾶσιν," "alles"]
+   ["εὐαρέστους" "welgevallig"]
+   ["εἶναι," "te zijn"]
+   ["μὴ" "niet"]
+   ["ἀντιλέγοντας," "tegensprekend"]],
+  10
+  [["μὴ" "niet"]
+   ["νοσφιζομένους," "ontstelend"]
+   ["ἀλλὰ" "maar"]
+   ["πᾶσαν" "alle"]
+   ["πίστιν" "trouw"]
+   ["ἐνδεικνυμένους" "tonend"]
+   ["ἀγαθήν," "goed"]
+   ["ἵνα" "opdat"]
+   ["τὴν" "de"]
+   ["διδασκαλίαν" "leer"]
+   ["τὴν" "de"]
+   ["τοῦ" "de"]
+   ["σωτῆρος" "Verlosser"]
+   ["ἡμῶν" "ons"]
+   ["θεοῦ" "God"]
+   ["κοσμῶσιν" "zij sieren"]
+   ["ἐν" "in"]
+   ["πᾶσιν." "alles"]],
+  11
+  [["Ἐπεφάνη" "is verschenen"]
+   ["γὰρ" "want"]
+   ["ἡ" "de"]
+   ["χάρις" "genade"]
+   ["τοῦ" "de"]
+   ["θεοῦ" "God"]
+   ["σωτήριος" "heilbrengend"]
+   ["πᾶσιν" "alle"]
+   ["ἀνθρώποις," "mensen"]],
+  12
+  [["παιδεύουσα" "onderwijzend"]
+   ["ἡμᾶς" "ons"]
+   ["ἵνα" "opdat"]
+   ["ἀρνησάμενοι" "afzeggend"]
+   ["τὴν" "de"]
+   ["ἀσέβειαν" "goddeloosheid"]
+   ["καὶ" "en"]
+   ["τὰς" "de"]
+   ["κοσμικὰς" "wereldse"]
+   ["ἐπιθυμίας" "begeerten"]
+   ["σωφρόνως" "bezadigd"]
+   ["καὶ" "en"]
+   ["δικαίως" "rechtvaardig"]
+   ["καὶ" "en"]
+   ["εὐσεβῶς" "godvruchtig"]
+   ["ζήσωμεν" "wij zouden leven"]
+   ["ἐν" "in"]
+   ["τῷ" "de"]
+   ["νῦν" "nu"]
+   ["αἰῶνι," "eeuw"]],
+  13
+  [["προσδεχόμενοι" "verwachtende"]
+   ["τὴν" "de"]
+   ["μακαρίαν" "zalige"]
+   ["ἐλπίδα" "hoop"]
+   ["καὶ" "en"]
+   ["ἐπιφάνειαν" "verschijning"]
+   ["τῆς" "van de"]
+   ["δόξης" "heerlijkheid"]
+   ["τοῦ" "van de"]
+   ["μεγάλου" "grote"]
+   ["θεοῦ" "God"]
+   ["καὶ" "en"]
+   ["σωτῆρος" "Verlosser"]
+   ["ἡμῶν" "onze"]
+   ["Χριστοῦ" "Christus"]
+   ["Ἰησοῦ," "Jezus"]],
+  14
+  [["ὃς" "die"]
+   ["ἔδωκεν" "gaf"]
+   ["ἑαυτὸν" "zichzelf"]
+   ["ὑπὲρ" "voor"]
+   ["ἡμῶν" "ons"]
+   ["ἵνα" "opdat"]
+   ["λυτρώσηται" "hij zou loskopen"]
+   ["ἡμᾶς" "ons"]
+   ["ἀπὸ" "van"]
+   ["πάσης" "alle"]
+   ["ἀνομίας" "wetteloosheid"]
+   ["καὶ" "en"]
+   ["καθαρίσῃ" "reinige"]
+   ["ἑαυτῷ" "voor zichzelf"]
+   ["λαὸν" "een volk"]
+   ["περιούσιον," "eigen"]
+   ["ζηλωτὴν" "ijverig"]
+   ["καλῶν" "goede"]
+   ["ἔργων." "werken"]],
+  15
+  [["Ταῦτα" "Deze dingen"]
+   ["λάλει" "spreek"]
+   ["καὶ" "en"]
+   ["παρακάλει" "vermaan"]
+   ["καὶ" "en"]
+   ["ἔλεγχε" "bestraf"]
+   ["μετὰ" "met"]
+   ["πάσης" "alle"]
+   ["ἐπιταγῆς·" "gezag"]
+   ["μηδείς" "niemand"]
+   ["σου" "jou"]
+   ["περιφρονείτω." "verachte"]]}}

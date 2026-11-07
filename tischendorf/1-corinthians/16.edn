@@ -1,0 +1,387 @@
+{:lang :nl,
+ :book :1-corinthians,
+ :chapter 16,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Περὶ" "betreffende"]
+   ["δὲ" "echter"]
+   ["τῆς" "de"]
+   ["λογίας" "inzameling"]
+   ["τῆς" "de"]
+   ["εἰς" "voor"]
+   ["τοὺς" "de"]
+   ["ἁγίους," "heiligen"]
+   ["ὥσπερ" "zoals"]
+   ["διέταξα" "heb ik voorgeschreven"]
+   ["ταῖς" "de"]
+   ["ἐκκλησίαις" "gemeenten"]
+   ["τῆς" "van"]
+   ["Γαλατίας," "Galatië"]
+   ["οὕτως" "zo"]
+   ["καὶ" "ook"]
+   ["ὑμεῖς" "jullie"]
+   ["ποιήσατε." "doet"]],
+  2
+  [["κατὰ" "op"]
+   ["μίαν" "eerste"]
+   ["σαββάτου" "dag van de sabbat"]
+   ["ἕκαστος" "ieder"]
+   ["ὑμῶν" "van jullie"]
+   ["παρ'" "bij"]
+   ["ἑαυτῷ" "zichzelf"]
+   ["τιθέτω" "stelle weg"]
+   ["θησαυρίζων" "opsparerend"]
+   ["ὅ" "wat"]
+   ["τι" "iets"]
+   ["ἂν" "ook maar"]
+   ["εὐοδῶται," "voorspoedig is"]
+   ["ἵνα" "opdat"]
+   ["μὴ" "niet"]
+   ["ὅταν" "wanneer"]
+   ["ἔλθω" "ik kom"]
+   ["τότε" "dan"]
+   ["λογίαι" "inzamelingen"]
+   ["γίνωνται." "gedaan worden"]],
+  3
+  [["ὅταν" "wanneer"]
+   ["δὲ" "dan"]
+   ["παραγένωμαι," "ik aankom"]
+   ["οὓς" "wie"]
+   ["ἐὰν" "als"]
+   ["δοκιμάσητε," "jullie goedkeuren"]
+   ["δι'" "door"]
+   ["ἐπιστολῶν" "brieven"]
+   ["τούτους" "dezen"]
+   ["πέμψω" "zal ik zenden"]
+   ["ἀπενεγκεῖν" "om over te brengen"]
+   ["τὴν" "de"]
+   ["χάριν" "gift"]
+   ["ὑμῶν" "van jullie"]
+   ["εἰς" "naar"]
+   ["Ἱερουσαλήμ·" "Jeruzalem"]],
+  4
+  [["ἐὰν" "als"]
+   ["δὲ" "maar"]
+   ["ᾖ" "het is"]
+   ["ἄξιον" "waardig"]
+   ["τοῦ" "het"]
+   ["κἀμὲ" "en mij"]
+   ["πορεύεσθαι," "te reizen"]
+   ["σὺν" "met"]
+   ["ἐμοὶ" "mij"]
+   ["πορεύσονται." "zullen zij reizen"]],
+  5
+  [["ἐλεύσομαι" "ik zal komen"]
+   ["δὲ" "echter"]
+   ["πρὸς" "naar"]
+   ["ὑμᾶς" "jullie"]
+   ["ὅταν" "wanneer"]
+   ["Μακεδονίαν" "Macedonië"]
+   ["διέλθω·" "ik doortrek"]
+   ["Μακεδονίαν" "Macedonië"]
+   ["γὰρ" "want"]
+   ["διέρχομαι," "ik doortrek"]],
+  6
+  [["πρὸς" "bij"]
+   ["ὑμᾶς" "jullie"]
+   ["δὲ" "echter"]
+   ["τυχὸν" "misschien"]
+   ["παραμενῶ" "zal ik blijven"]
+   ["ἢ" "of"]
+   ["καὶ" "ook"]
+   ["παραχειμάσω," "zal ik overwinteren"]
+   ["ἵνα" "opdat"]
+   ["ὑμεῖς" "jullie"]
+   ["με" "mij"]
+   ["προπέμψητε" "voorthelpen"]
+   ["οὗ" "waarheen"]
+   ["ἐὰν" "als"]
+   ["πορεύωμαι." "ik reis"]],
+  7
+  [["οὐ" "niet"]
+   ["θέλω" "wil ik"]
+   ["γὰρ" "want"]
+   ["ὑμᾶς" "jullie"]
+   ["ἄρτι" "nu"]
+   ["ἐν" "in"]
+   ["παρόδῳ" "doortocht"]
+   ["ἰδεῖν," "te zien"]
+   ["ἐλπίζω" "verwacht ik"]
+   ["γὰρ" "want"]
+   ["χρόνον" "tijd"]
+   ["τινὰ" "een zekere"]
+   ["ἐπιμεῖναι" "te blijven"]
+   ["πρὸς" "bij"]
+   ["ὑμᾶς," "jullie"]
+   ["ἐὰν" "als"]
+   ["ὁ" "de"]
+   ["κύριος" "Heer"]
+   ["ἐπιτρέψῃ." "toestaat"]],
+  8
+  [["ἐπιμενῶ" "ik zal blijven"]
+   ["δὲ" "echter"]
+   ["ἐν" "in"]
+   ["Ἐφέσῳ" "Efeze"]
+   ["ἕως" "tot"]
+   ["τῆς" "de"]
+   ["πεντηκοστῆς·" "Pinksteren"]],
+  9
+  [["θύρα" "deur"]
+   ["γάρ" "want"]
+   ["μοι" "mij"]
+   ["ἀνέῳγεν" "is geopend"]
+   ["μεγάλη" "grote"]
+   ["καὶ" "en"]
+   ["ἐνεργής," "werkzame"]
+   ["καὶ" "en"]
+   ["ἀντικείμενοι" "tegenstanders"]
+   ["πολλοί." "velen"]],
+  10
+  [["Ἐὰν" "als"]
+   ["δὲ" "echter"]
+   ["ἔλθῃ" "komt"]
+   ["Τιμόθεος," "Timotheüs"]
+   ["βλέπετε" "ziet erop toe"]
+   ["ἵνα" "dat"]
+   ["ἀφόβως" "onbevreesd"]
+   ["γένηται" "hij zij"]
+   ["πρὸς" "bij"]
+   ["ὑμᾶς," "jullie"]
+   ["τὸ" "het"]
+   ["γὰρ" "want"]
+   ["ἔργον" "werk"]
+   ["κυρίου" "van de Heer"]
+   ["ἐργάζεται" "verricht"]
+   ["ὡς" "zoals"]
+   ["κἀγώ·" "en ik"]],
+  11
+  [["μή" "dat niet"]
+   ["τις" "iemand"]
+   ["οὖν" "dan ook"]
+   ["αὐτὸν" "hem"]
+   ["ἐξουθενήσῃ." "verachte"]
+   ["προπέμψατε" "begeleidt"]
+   ["δὲ" "maar"]
+   ["αὐτὸν" "hem"]
+   ["ἐν" "in"]
+   ["εἰρήνῃ," "vrede"]
+   ["ἵνα" "opdat"]
+   ["ἔλθῃ" "hij komt"]
+   ["πρός" "naar"]
+   ["με," "mij"]
+   ["ἐκδέχομαι" "wacht ik"]
+   ["γὰρ" "want"]
+   ["αὐτὸν" "hem"]
+   ["μετὰ" "met"]
+   ["τῶν" "de"]
+   ["ἀδελφῶν." "broeders"]],
+  12
+  [["Περὶ" "over"]
+   ["δὲ" "wat betreft"]
+   ["Ἀπολλὼ" "Apollos"]
+   ["τοῦ" "de"]
+   ["ἀδελφοῦ," "broeder"]
+   ["πολλὰ" "dringend"]
+   ["παρεκάλεσα" "spoorde ik aan"]
+   ["αὐτὸν" "hem"]
+   ["ἵνα" "opdat"]
+   ["ἔλθῃ" "hij zou komen"]
+   ["πρὸς" "naar"]
+   ["ὑμᾶς" "jullie"]
+   ["μετὰ" "met"]
+   ["τῶν" "de"]
+   ["ἀδελφῶν·" "broeders"]
+   ["καὶ" "en"]
+   ["πάντως" "geenszins"]
+   ["οὐκ" "niet"]
+   ["ἦν" "was het"]
+   ["θέλημα" "de wil"]
+   ["ἵνα" "opdat"]
+   ["νῦν" "nu"]
+   ["ἔλθῃ," "hij zou komen"]
+   ["ἐλεύσεται" "hij zal komen"]
+   ["δὲ" "maar"]
+   ["ὅταν" "wanneer"]
+   ["εὐκαιρήσῃ." "het hem uitkomt"]],
+  13
+  [["Γρηγορεῖτε," "waakt"]
+   ["στήκετε" "staat vast"]
+   ["ἐν" "in"]
+   ["τῇ" "de"]
+   ["πίστει," "geloof"]
+   ["ἀνδρίζεσθε," "gedraagt u manmoedig"]
+   ["κραταιοῦσθε·" "wordt sterk"]],
+  14
+  [["πάντα" "alles"]
+   ["ὑμῶν" "van jullie"]
+   ["ἐν" "in"]
+   ["ἀγάπῃ" "liefde"]
+   ["γινέσθω." "moet geschieden"]],
+  15
+  [["Παρακαλῶ" "ik spoor aan"]
+   ["δὲ" "nu"]
+   ["ὑμᾶς," "jullie"]
+   ["ἀδελφοί·" "broeders"]
+   ["οἴδατε" "jullie weten"]
+   ["τὴν" "de"]
+   ["οἰκίαν" "huisgezin"]
+   ["Στεφανᾶ," "van Stephanas"]
+   ["ὅτι" "dat"]
+   ["ἔστιν" "het is"]
+   ["ἀπαρχὴ" "eersteling"]
+   ["τῆς" "van"]
+   ["Ἀχαϊας" "Achaïa"]
+   ["καὶ" "en"]
+   ["εἰς" "tot"]
+   ["διακονίαν" "dienst"]
+   ["τοῖς" "aan"]
+   ["ἁγίοις" "de heiligen"]
+   ["ἔταξαν" "zij hebben zich gesteld"]
+   ["ἑαυτούς·" "zichzelf"]],
+  16
+  [["ἵνα" "opdat"]
+   ["καὶ" "ook"]
+   ["ὑμεῖς" "jullie"]
+   ["ὑποτάσσησθε" "jullie onderwerpen u"]
+   ["τοῖς" "aan"]
+   ["τοιούτοις" "zulke mensen"]
+   ["καὶ" "en"]
+   ["παντὶ" "aan elk"]
+   ["τῷ" "de"]
+   ["συνεργοῦντι" "medewerker"]
+   ["καὶ" "en"]
+   ["κοπιῶντι." "arbeider"]],
+  17
+  [["χαίρω" "ik verblijd mij"]
+   ["δὲ" "nu"]
+   ["ἐπὶ" "over"]
+   ["τῇ" "de"]
+   ["παρουσίᾳ" "komst"]
+   ["Στεφανᾶ" "van Stephanas"]
+   ["καὶ" "en"]
+   ["Φορτουνάτου" "van Fortunatus"]
+   ["καὶ" "en"]
+   ["Ἀχαϊκοῦ," "van Achaïcus"]
+   ["ὅτι" "omdat"]
+   ["τὸ" "het"]
+   ["ὑμέτερον" "van jullie"]
+   ["ὑστέρημα" "tekort"]
+   ["οὗτοι" "dezen"]
+   ["ἀνεπλήρωσαν," "hebben aangevuld"]],
+  18
+  [["ἀνέπαυσαν" "zij hebben verkwikt"]
+   ["γὰρ" "want"]
+   ["τὸ" "de"]
+   ["ἐμὸν" "mijn"]
+   ["πνεῦμα" "geest"]
+   ["καὶ" "en"]
+   ["τὸ" "het"]
+   ["ὑμῶν." "van jullie"]
+   ["ἐπιγινώσκετε" "erkent"]
+   ["οὖν" "dan"]
+   ["τοὺς" "de"]
+   ["τοιούτους." "zulke mensen"]],
+  19
+  [["Ἀσπάζονται" "zij groeten"]
+   ["ὑμᾶς" "jullie"]
+   ["αἱ" "de"]
+   ["ἐκκλησίαι" "gemeenten"]
+   ["τῆς" "van"]
+   ["Ἀσίας." "Asia"]
+   ["ἀσπάζεται" "groet"]
+   ["ὑμᾶς" "jullie"]
+   ["ἐν" "in"]
+   ["κυρίῳ" "de Heer"]
+   ["πολλὰ" "veel"]
+   ["Ἀκύλας" "Aquila"]
+   ["καὶ" "en"]
+   ["Πρίσκα" "Priscilla"]
+   ["σὺν" "samen met"]
+   ["τῇ" "de"]
+   ["κατ'" "in"]
+   ["οἶκον" "huis"]
+   ["αὐτῶν" "van hen"]
+   ["ἐκκλησίᾳ." "gemeente"]],
+  20
+  [["ἀσπάζονται" "groeten"]
+   ["ὑμᾶς" "jullie"]
+   ["οἱ" "de"]
+   ["ἀδελφοὶ" "broeders"]
+   ["πάντες." "allen"]
+   ["ἀσπάσασθε" "groet"]
+   ["ἀλλήλους" "elkaar"]
+   ["ἐν" "met"]
+   ["φιλήματι" "kus"]
+   ["ἁγίῳ." "heilige"]],
+  21
+  [["Ὁ" "de"]
+   ["ἀσπασμὸς" "groet"]
+   ["τῇ" "de"]
+   ["ἐμῇ" "mijn"]
+   ["χειρὶ" "hand"]
+   ["Παύλου." "Paulus"]],
+  22
+  [["εἴ" "als"]
+   ["τις" "iemand"]
+   ["οὐ" "niet"]
+   ["φιλεῖ" "liefheeft"]
+   ["τὸν" "de"]
+   ["κύριον," "Heer"]
+   ["ἤτω" "zij"]
+   ["ἀνάθεμα." "vloek"]
+   ["μαρὰν" "maran"]
+   ["ἀθά." "atha"]],
+  23
+  [["ἡ" "de"]
+   ["χάρις" "genade"]
+   ["τοῦ" "van de"]
+   ["κυρίου" "Heer"]
+   ["Ἰησοῦ" "Jezus"]
+   ["μεθ'" "met"]
+   ["ὑμῶν." "jullie"]],
+  24
+  [["ἡ" "de"]
+   ["ἀγάπη" "liefde"]
+   ["μου" "mijn"]
+   ["μετὰ" "met"]
+   ["πάντων" "allen"]
+   ["ὑμῶν" "jullie"]
+   ["ἐν" "in"]
+   ["Χριστῷ" "Christus"]
+   ["Ἰησοῦ." "Jezus"]]}}

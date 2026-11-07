@@ -1,0 +1,278 @@
+{:lang :nl,
+ :book :2-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "e4e2f9d8e5570790f2f919c59a134537e032972bd9d0feb8a853def17986f0cd"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τρίτον" "voor de derde keer"]
+   ["τοῦτο" "dit"]
+   ["ἔρχομαι" "kom ik"]
+   ["πρὸς" "naar"]
+   ["ὑμᾶς·" "jullie"]
+   ["ἐπὶ" "op"]
+   ["στόματος" "van de mond"]
+   ["δύο" "twee"]
+   ["μαρτύρων" "getuigen"]
+   ["καὶ" "en"]
+   ["τριῶν" "drie"]
+   ["σταθήσεται" "zal vaststaan"]
+   ["πᾶν" "elk"]
+   ["ῥῆμα." "woord"]],
+  2
+  [["προείρηκα" "ik heb vooraf gezegd"]
+   ["καὶ" "en"]
+   ["προλέγω" "zeg ik vooraf"]
+   ["ὡς" "zoals"]
+   ["παρὼν" "aanwezig"]
+   ["τὸ" "het"]
+   ["δεύτερον" "tweede keer"]
+   ["καὶ" "en"]
+   ["ἀπὼν" "afwezig"]
+   ["νῦν" "nu"]
+   ["τοῖς" "aan de"]
+   ["προημαρτηκόσιν" "die eerder gezondigd hebben"]
+   ["καὶ" "en"]
+   ["τοῖς" "aan de"]
+   ["λοιποῖς" "overigen"]
+   ["πᾶσιν," "allen"]
+   ["ὅτι" "dat"]
+   ["ἐὰν" "indien"]
+   ["ἔλθω" "ik kom"]
+   ["εἰς" "naar"]
+   ["τὸ" "het"]
+   ["πάλιν" "opnieuw"]
+   ["οὐ" "niet"]
+   ["φείσομαι," "zal ik sparen"]],
+  3
+  [["ἐπεὶ" "aangezien"]
+   ["δοκιμὴν" "een bewijs"]
+   ["ζητεῖτε" "zoeken jullie"]
+   ["τοῦ" "van de"]
+   ["ἐν" "in"]
+   ["ἐμοὶ" "mij"]
+   ["λαλοῦντος" "sprekende"]
+   ["Χριστοῦ·" "van Christus"]
+   ["ὃς" "die"]
+   ["εἰς" "ten opzichte van"]
+   ["ὑμᾶς" "jullie"]
+   ["οὐκ" "niet"]
+   ["ἀσθενεῖ" "zwak is"]
+   ["ἀλλὰ" "maar"]
+   ["δυνατεῖ" "krachtig is"]
+   ["ἐν" "in"]
+   ["ὑμῖν." "jullie"]],
+  4
+  [["καὶ" "want"]
+   ["γὰρ" "immers"]
+   ["ἐσταυρώθη" "is gekruisigd"]
+   ["ἐξ" "uit"]
+   ["ἀσθενείας," "zwakheid"]
+   ["ἀλλὰ" "maar"]
+   ["ζῇ" "leeft"]
+   ["ἐκ" "uit"]
+   ["δυνάμεως" "kracht"]
+   ["θεοῦ." "van God"]
+   ["καὶ" "want"]
+   ["γὰρ" "immers"]
+   ["ἡμεῖς" "wij"]
+   ["ἀσθενοῦμεν" "zijn wij zwak"]
+   ["ἐν" "in"]
+   ["αὐτῷ," "hem"]
+   ["ἀλλὰ" "maar"]
+   ["ζήσομεν" "zullen wij leven"]
+   ["σὺν" "met"]
+   ["αὐτῷ" "hem"]
+   ["ἐκ" "uit"]
+   ["δυνάμεως" "kracht"]
+   ["θεοῦ" "van God"]
+   ["εἰς" "ten opzichte van"]
+   ["ὑμᾶς." "jullie"]],
+  5
+  [["ἑαυτοὺς" "jezelf"]
+   ["πειράζετε" "beproeft"]
+   ["εἰ" "of"]
+   ["ἐστὲ" "jullie zijn"]
+   ["ἐν" "in"]
+   ["τῇ" "de"]
+   ["πίστει," "geloof"]
+   ["ἑαυτοὺς" "jezelf"]
+   ["δοκιμάζετε·" "onderzoekt"]
+   ["ἢ" "of"]
+   ["οὐκ" "niet"]
+   ["ἐπιγινώσκετε" "herkennen jullie"]
+   ["ἑαυτοὺς" "jezelf"]
+   ["ὅτι" "dat"]
+   ["Χριστὸς" "Christus"]
+   ["Ἰησοῦς" "Jezus"]
+   ["ἐν" "in"]
+   ["ὑμῖν;" "jullie"]
+   ["εἰ" "of"]
+   ["μήτι" "wellicht"]
+   ["ἀδόκιμοί" "verworpen"]
+   ["ἐστε." "zijn jullie"]],
+  6
+  [["ἐλπίζω" "ik hoop"]
+   ["δὲ" "echter"]
+   ["ὅτι" "dat"]
+   ["γνώσεσθε" "jullie zullen weten"]
+   ["ὅτι" "dat"]
+   ["ἡμεῖς" "wij"]
+   ["οὐκ" "niet"]
+   ["ἐσμὲν" "wij zijn"]
+   ["ἀδόκιμοι." "verworpen"]],
+  7
+  [["εὐχόμεθα" "wij bidden"]
+   ["δὲ" "echter"]
+   ["πρὸς" "tot"]
+   ["τὸν" "de"]
+   ["θεὸν" "God"]
+   ["μὴ" "niet"]
+   ["ποιῆσαι" "te doen"]
+   ["ὑμᾶς" "jullie"]
+   ["κακὸν" "kwaad"]
+   ["μηδέν," "niets"]
+   ["οὐχ" "niet"]
+   ["ἵνα" "opdat"]
+   ["ἡμεῖς" "wij"]
+   ["δόκιμοι" "beproefd"]
+   ["φανῶμεν," "zullen blijken"]
+   ["ἀλλ'" "maar"]
+   ["ἵνα" "opdat"]
+   ["ὑμεῖς" "jullie"]
+   ["τὸ" "het"]
+   ["καλὸν" "goede"]
+   ["ποιῆτε," "doen"]
+   ["ἡμεῖς" "wij"]
+   ["δὲ" "echter"]
+   ["ὡς" "als"]
+   ["ἀδόκιμοι" "verworpen"]
+   ["ὦμεν." "mogen zijn"]],
+  8
+  [["οὐ" "niet"]
+   ["γὰρ" "want"]
+   ["δυνάμεθά" "kunnen wij"]
+   ["τι" "iets"]
+   ["κατὰ" "tegen"]
+   ["τῆς" "de"]
+   ["ἀληθείας," "waarheid"]
+   ["ἀλλὰ" "maar"]
+   ["ὑπὲρ" "voor"]
+   ["τῆς" "de"]
+   ["ἀληθείας." "waarheid"]],
+  9
+  [["χαίρομεν" "wij verblijden ons"]
+   ["γὰρ" "want"]
+   ["ὅταν" "wanneer"]
+   ["ἡμεῖς" "wij"]
+   ["ἀσθενῶμεν," "zwak zijn"]
+   ["ὑμεῖς" "jullie"]
+   ["δὲ" "maar"]
+   ["δυνατοὶ" "krachtig"]
+   ["ἦτε·" "zijn"]
+   ["τοῦτο" "dit"]
+   ["καὶ" "en"]
+   ["εὐχόμεθα," "wij bidden"]
+   ["τὴν" "de"]
+   ["ὑμῶν" "jullie"]
+   ["κατάρτισιν." "volmaking"]],
+  10
+  [["διὰ" "om"]
+   ["τοῦτο" "dit"]
+   ["ταῦτα" "dit alles"]
+   ["ἀπὼν" "afwezig"]
+   ["γράφω," "schrijf ik"]
+   ["ἵνα" "opdat"]
+   ["παρὼν" "aanwezig"]
+   ["μὴ" "niet"]
+   ["ἀποτόμως" "scherp"]
+   ["χρήσωμαι" "ik gebruik"]
+   ["κατὰ" "volgens"]
+   ["τὴν" "de"]
+   ["ἐξουσίαν" "gezag"]
+   ["ἣν" "welke"]
+   ["ὁ" "de"]
+   ["κύριος" "Heer"]
+   ["ἔδωκέν" "heeft gegeven"]
+   ["μοι," "mij"]
+   ["εἰς" "tot"]
+   ["οἰκοδομὴν" "opbouw"]
+   ["καὶ" "en"]
+   ["οὐκ" "niet"]
+   ["εἰς" "tot"]
+   ["καθαίρεσιν." "afbraak"]],
+  11
+  [["Λοιπόν," "verder"]
+   ["ἀδελφοί," "broeders"]
+   ["χαίρετε," "weest verheugd"]
+   ["καταρτίζεσθε," "wordt volkomen"]
+   ["παρακαλεῖσθε," "wordt vertroost"]
+   ["τὸ" "het"]
+   ["αὐτὸ" "zelfde"]
+   ["φρονεῖτε," "denkt"]
+   ["εἰρηνεύετε," "leeft in vrede"]
+   ["καὶ" "en"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["τῆς" "van de"]
+   ["ἀγάπης" "liefde"]
+   ["καὶ" "en"]
+   ["εἰρήνης" "vrede"]
+   ["ἔσται" "zal zijn"]
+   ["μεθ'" "met"]
+   ["ὑμῶν." "jullie"]],
+  12
+  [["ἀσπάσασθε" "groet"]
+   ["ἀλλήλους" "elkaar"]
+   ["ἐν" "met"]
+   ["ἁγίῳ" "heilige"]
+   ["φιλήματι." "kus"]
+   ["ἀσπάζονται" "groeten"]
+   ["ὑμᾶς" "jullie"]
+   ["οἱ" "de"]
+   ["ἅγιοι" "heiligen"]
+   ["πάντες." "allen"]],
+  13
+  [["Ἡ" "de"]
+   ["χάρις" "genade"]
+   ["τοῦ" "van de"]
+   ["κυρίου" "Heer"]
+   ["Ἰησοῦ" "Jezus"]
+   ["Χριστοῦ" "Christus"]
+   ["καὶ" "en"]
+   ["ἡ" "de"]
+   ["ἀγάπη" "liefde"]
+   ["τοῦ" "van de"]
+   ["θεοῦ" "God"]
+   ["καὶ" "en"]
+   ["ἡ" "de"]
+   ["κοινωνία" "gemeenschap"]
+   ["τοῦ" "van de"]
+   ["ἁγίου" "heilige"]
+   ["πνεύματος" "Geest"]
+   ["μετὰ" "met"]
+   ["πάντων" "allen"]
+   ["ὑμῶν." "jullie"]]}}

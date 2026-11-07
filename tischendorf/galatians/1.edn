@@ -1,0 +1,425 @@
+{:lang :nl,
+ :book :galatians,
+ :chapter 1,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "78b94b8455dd0416c1de29695e76932df6ef622440f0b17c4dd8a85a73a484a6"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Παῦλος" "Paulus"]
+   ["ἀπόστολος," "apostel"]
+   ["οὐκ" "niet"]
+   ["ἀπ'" "van"]
+   ["ἀνθρώπων" "mensen"]
+   ["οὐδὲ" "noch"]
+   ["δι'" "door"]
+   ["ἀνθρώπου" "een mens"]
+   ["ἀλλὰ" "maar"]
+   ["διὰ" "door"]
+   ["Ἰησοῦ" "Jezus"]
+   ["Χριστοῦ" "Christus"]
+   ["καὶ" "en"]
+   ["θεοῦ" "God"]
+   ["πατρὸς" "Vader"]
+   ["τοῦ" "die"]
+   ["ἐγείραντος" "die opwekte"]
+   ["αὐτὸν" "hem"]
+   ["ἐκ" "uit"]
+   ["νεκρῶν," "de doden"]],
+  2
+  [["καὶ" "en"]
+   ["οἱ" "de"]
+   ["σὺν" "met"]
+   ["ἐμοὶ" "mij"]
+   ["πάντες" "alle"]
+   ["ἀδελφοί," "broeders"]
+   ["ταῖς" "de"]
+   ["ἐκκλησίαις" "gemeenten"]
+   ["τῆς" "van"]
+   ["Γαλατίας·" "Galatië"]],
+  3
+  [["χάρις" "genade"]
+   ["ὑμῖν" "u"]
+   ["καὶ" "en"]
+   ["εἰρήνη" "vrede"]
+   ["ἀπὸ" "van"]
+   ["θεοῦ" "God"]
+   ["πατρὸς" "Vader"]
+   ["καὶ" "en"]
+   ["κυρίου" "de Heere"]
+   ["ἡμῶν" "onze"]
+   ["Ἰησοῦ" "Jezus"]
+   ["Χριστοῦ," "Christus"]],
+  4
+  [["τοῦ" "die"]
+   ["δόντος" "gaf"]
+   ["ἑαυτὸν" "zichzelf"]
+   ["περὶ" "voor"]
+   ["τῶν" "de"]
+   ["ἁμαρτιῶν" "zonden"]
+   ["ἡμῶν" "onzer"]
+   ["ὅπως" "opdat"]
+   ["ἐξέληται" "hij ons zou wegrukken"]
+   ["ἡμᾶς" "ons"]
+   ["ἐκ" "uit"]
+   ["τοῦ" "de"]
+   ["αἰῶνος" "tegenwoordige wereldtijd"]
+   ["τοῦ" "de"]
+   ["ἐνεστῶτος" "tegenwoordige"]
+   ["πονηροῦ" "kwade"]
+   ["κατὰ" "overeenkomstig"]
+   ["τὸ" "het"]
+   ["θέλημα" "welbehagen"]
+   ["τοῦ" "van"]
+   ["θεοῦ" "God"]
+   ["καὶ" "en"]
+   ["πατρὸς" "Vader"]
+   ["ἡμῶν," "onzer"]],
+  5
+  [["ᾧ" "hem"]
+   ["ἡ" "de"]
+   ["δόξα" "heerlijkheid"]
+   ["εἰς" "tot in"]
+   ["τοὺς" "de"]
+   ["αἰῶνας" "eeuwen"]
+   ["τῶν" "der"]
+   ["αἰώνων·" "eeuwen"]
+   ["ἀμήν." "amen"]],
+  6
+  [["Θαυμάζω" "Ik verwonder mij"]
+   ["ὅτι" "dat"]
+   ["οὕτως" "zo"]
+   ["ταχέως" "snel"]
+   ["μετατίθεσθε" "gij u laat afwenden"]
+   ["ἀπὸ" "van"]
+   ["τοῦ" "hem die"]
+   ["καλέσαντος" "geroepen heeft"]
+   ["ὑμᾶς" "u"]
+   ["ἐν" "in"]
+   ["χάριτι" "genade"]
+   ["Χριστοῦ" "Christus"]
+   ["εἰς" "tot"]
+   ["ἕτερον" "een ander"]
+   ["εὐαγγέλιον," "evangelie"]],
+  7
+  [["ὃ" "dat"]
+   ["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["ἄλλο·" "anders"]
+   ["εἰ" "als"]
+   ["μή" "sommigen"]
+   ["τινές" "er"]
+   ["εἰσιν" "zijn"]
+   ["οἱ" "die"]
+   ["ταράσσοντες" "in verwarring brengen"]
+   ["ὑμᾶς" "jullie"]
+   ["καὶ" "en"]
+   ["θέλοντες" "willen"]
+   ["μεταστρέψαι" "verkeren"]
+   ["τὸ" "het"]
+   ["εὐαγγέλιον" "evangelie"]
+   ["τοῦ" "van"]
+   ["Χριστοῦ." "Christus"]],
+  8
+  [["ἀλλὰ" "maar"]
+   ["καὶ" "ook"]
+   ["ἐὰν" "indien"]
+   ["ἡμεῖς" "wij"]
+   ["ἢ" "of"]
+   ["ἄγγελος" "een engel"]
+   ["ἐξ" "uit"]
+   ["οὐρανοῦ" "de hemel"]
+   ["εὐαγγελίσηται" "evangelie verkondigt"]
+   ["παρ'" "anders dan"]
+   ["ὃ" "wat"]
+   ["εὐηγγελισάμεθα" "wij verkondigd hebben"]
+   ["ὑμῖν," "jullie"]
+   ["ἀνάθεμα" "vervloekt"]
+   ["ἔστω." "hij zij"]],
+  9
+  [["ὡς" "zoals"]
+   ["προειρήκαμεν," "wij tevoren gezegd hebben"]
+   ["καὶ" "en"]
+   ["ἄρτι" "nu"]
+   ["πάλιν" "weer"]
+   ["λέγω," "zeg ik"]
+   ["εἴ" "indien"]
+   ["τις" "iemand"]
+   ["ὑμᾶς" "jullie"]
+   ["εὐαγγελίζεται" "evangelie verkondigt"]
+   ["παρ'" "anders dan"]
+   ["ὃ" "wat"]
+   ["παρελάβετε," "jullie ontvangen hebben"]
+   ["ἀνάθεμα" "vervloekt"]
+   ["ἔστω." "hij zij"]],
+  10
+  [["ἄρτι" "nu"]
+   ["γὰρ" "want"]
+   ["ἀνθρώπους" "mensen"]
+   ["πείθω" "overtuig ik"]
+   ["ἢ" "of"]
+   ["τὸν" "de"]
+   ["θεόν;" "God"]
+   ["ἢ" "of"]
+   ["ζητῶ" "zoek ik"]
+   ["ἀνθρώποις" "mensen"]
+   ["ἀρέσκειν;" "tevreden te stellen"]
+   ["εἰ" "of"]
+   ["ἔτι" "nog"]
+   ["ἀνθρώποις" "mensen"]
+   ["ἤρεσκον," "stelde ik tevreden"]
+   ["Χριστοῦ" "van Christus"]
+   ["δοῦλος" "slaaf"]
+   ["οὐκ" "niet"]
+   ["ἂν" "dan"]
+   ["ἤμην." "was ik"]],
+  11
+  [["Γνωρίζω" "Ik maak bekend"]
+   ["δὲ" "maar"]
+   ["ὑμῖν," "aan jullie"]
+   ["ἀδελφοί," "broeders"]
+   ["τὸ" "het"]
+   ["εὐαγγέλιον" "evangelie"]
+   ["τὸ" "dat"]
+   ["εὐαγγελισθὲν" "geevangeliseerd is"]
+   ["ὑπ'" "door"]
+   ["ἐμοῦ" "mij"]
+   ["ὅτι" "dat"]
+   ["οὐκ" "niet"]
+   ["ἔστιν" "het is"]
+   ["κατὰ" "volgens"]
+   ["ἄνθρωπον·" "mens"]],
+  12
+  [["οὐδὲ" "want ook niet"]
+   ["γὰρ" "immers"]
+   ["ἐγὼ" "ik"]
+   ["παρὰ" "van"]
+   ["ἀνθρώπου" "mens"]
+   ["παρέλαβον" "ontving ik"]
+   ["αὐτό," "het"]
+   ["οὔτε" "noch"]
+   ["ἐδιδάχθην," "ben ik onderwezen"]
+   ["ἀλλὰ" "maar"]
+   ["δι'" "door"]
+   ["ἀποκαλύψεως" "openbaring"]
+   ["Ἰησοῦ" "van Jezus"]
+   ["Χριστοῦ." "Christus"]],
+  13
+  [["ἠκούσατε" "jullie hoorden"]
+   ["γὰρ" "immers"]
+   ["τὴν" "de"]
+   ["ἐμὴν" "mijn"]
+   ["ἀναστροφήν" "levenswandel"]
+   ["ποτε" "eertijds"]
+   ["ἐν" "in"]
+   ["τῷ" "de"]
+   ["Ἰουδαϊσμῷ," "jodendom"]
+   ["ὅτι" "dat"]
+   ["καθ'" "naar"]
+   ["ὑπερβολὴν" "bovenmate"]
+   ["ἐδίωκον" "vervolgde ik"]
+   ["τὴν" "de"]
+   ["ἐκκλησίαν" "gemeente"]
+   ["τοῦ" "van de"]
+   ["θεοῦ" "God"]
+   ["καὶ" "en"]
+   ["ἐπόρθουν" "verwoestte ik"]
+   ["αὐτήν," "haar"]],
+  14
+  [["καὶ" "en"]
+   ["προέκοπτον" "ging ik vooruit"]
+   ["ἐν" "in"]
+   ["τῷ" "het"]
+   ["Ἰουδαϊσμῷ" "jodendom"]
+   ["ὑπὲρ" "boven"]
+   ["πολλοὺς" "velen"]
+   ["συνηλικιώτας" "leeftijdgenoten"]
+   ["ἐν" "in"]
+   ["τῷ" "mijn"]
+   ["γένει" "geslacht"]
+   ["μου," "van mij"]
+   ["περισσοτέρως" "overvloediger"]
+   ["ζηλωτὴς" "ijveraar"]
+   ["ὑπάρχων" "zijnde"]
+   ["τῶν" "de"]
+   ["πατρικῶν" "vaderlijke"]
+   ["μου" "mijn"]
+   ["παραδόσεων." "overleveringen"]],
+  15
+  [["ὅτε" "toen"]
+   ["δὲ" "maar"]
+   ["εὐδόκησεν" "het welbehagen had"]
+   ["ὁ" "de"]
+   ["ἀφορίσας" "die afgezonderd had"]
+   ["με" "mij"]
+   ["ἐκ" "uit"]
+   ["κοιλίας" "moederschoot"]
+   ["μητρός" "moeder"]
+   ["μου" "van mij"]
+   ["καὶ" "en"]
+   ["καλέσας" "geroepen had"]
+   ["διὰ" "door"]
+   ["τῆς" "de"]
+   ["χάριτος" "genade"]
+   ["αὐτοῦ" "van hem"]],
+  16
+  [["ἀποκαλύψαι" "open tebaren"]
+   ["τὸν" "de"]
+   ["υἱὸν" "zoon"]
+   ["αὐτοῦ" "van hem"]
+   ["ἐν" "in"]
+   ["ἐμοὶ" "mij"]
+   ["ἵνα" "opdat"]
+   ["εὐαγγελίζωμαι" "ik evangeliseer"]
+   ["αὐτὸν" "hem"]
+   ["ἐν" "onder"]
+   ["τοῖς" "de"]
+   ["ἔθνεσιν," "heidenen"]
+   ["εὐθέως" "meteen"]
+   ["οὐ" "niet"]
+   ["προσανεθέμην" "legde ik voor"]
+   ["σαρκὶ" "aan vlees en bloed"]
+   ["καὶ" "en"]
+   ["αἵματι," "bloed"]],
+  17
+  [["οὐδὲ" "noch"]
+   ["ἀνῆλθον" "ging ik op"]
+   ["εἰς" "naar"]
+   ["Ἱεροσόλυμα" "Jeruzalem"]
+   ["πρὸς" "naar"]
+   ["τοὺς" "de"]
+   ["πρὸ" "vóór"]
+   ["ἐμοῦ" "mij"]
+   ["ἀποστόλους," "apostelen"]
+   ["ἀλλὰ" "maar"]
+   ["ἀπῆλθον" "ging ik weg"]
+   ["εἰς" "naar"]
+   ["Ἀραβίαν," "Arabië"]
+   ["καὶ" "en"]
+   ["πάλιν" "weer"]
+   ["ὑπέστρεψα" "keerde ik terug"]
+   ["εἰς" "naar"]
+   ["Δαμασκόν." "Damascus"]],
+  18
+  [["ἔπειτα" "daarna"]
+   ["μετὰ" "na"]
+   ["τρία" "drie"]
+   ["ἔτη" "jaar"]
+   ["ἀνῆλθον" "ging ik op"]
+   ["εἰς" "naar"]
+   ["Ἱεροσόλυμα" "Jeruzalem"]
+   ["ἱστορῆσαι" "om te leren kennen"]
+   ["Κηφᾶν," "Kefas"]
+   ["καὶ" "en"]
+   ["ἐπέμεινα" "bleef ik"]
+   ["πρὸς" "bij"]
+   ["αὐτὸν" "hem"]
+   ["ἡμέρας" "dagen"]
+   ["δεκαπέντε·" "vijftien"]],
+  19
+  [["ἕτερον" "een ander"]
+   ["δὲ" "maar"]
+   ["τῶν" "de"]
+   ["ἀποστόλων" "apostelen"]
+   ["οὐκ" "niet"]
+   ["εἶδον," "heb ik gezien"]
+   ["εἰ" "als niet"]
+   ["μὴ" "behalve"]
+   ["Ἰάκωβον" "Jakobus"]
+   ["τὸν" "de"]
+   ["ἀδελφὸν" "broer"]
+   ["τοῦ" "van de"]
+   ["κυρίου." "Heer"]],
+  20
+  [["ἃ" "wat"]
+   ["δὲ" "nu"]
+   ["γράφω" "schrijf ik"]
+   ["ὑμῖν," "aan jullie"]
+   ["ἰδοὺ" "zie"]
+   ["ἐνώπιον" "voor het aangezicht van"]
+   ["τοῦ" "de"]
+   ["θεοῦ" "God"]
+   ["ὅτι" "dat"]
+   ["οὐ" "niet"]
+   ["ψεύδομαι." "lieg ik"]],
+  21
+  [["ἔπειτα" "daarna"]
+   ["ἦλθον" "kwam ik"]
+   ["εἰς" "naar"]
+   ["τὰ" "de"]
+   ["κλίματα" "streken"]
+   ["τῆς" "van"]
+   ["Συρίας" "Syrië"]
+   ["καὶ" "en"]
+   ["τῆς" "van"]
+   ["Κιλικίας." "Cilicië"]],
+  22
+  [["ἤμην" "ik was"]
+   ["δὲ" "echter"]
+   ["ἀγνοούμενος" "onbekend"]
+   ["τῷ" "het"]
+   ["προσώπῳ" "aangezicht"]
+   ["ταῖς" "de"]
+   ["ἐκκλησίαις" "gemeenten"]
+   ["τῆς" "van"]
+   ["Ἰουδαίας" "Judea"]
+   ["ταῖς" "die"]
+   ["ἐν" "in"]
+   ["Χριστῷ," "Christus"]],
+  23
+  [["μόνον" "alleen"]
+   ["δὲ" "maar"]
+   ["ἀκούοντες" "hoorden zij"]
+   ["ἦσαν" "waren zij"]
+   ["ὅτι" "dat"]
+   ["ὁ" "de"]
+   ["διώκων" "vervolger"]
+   ["ἡμᾶς" "ons"]
+   ["ποτε" "eertijds"]
+   ["νῦν" "nu"]
+   ["εὐαγγελίζεται" "verkondigt het evangelie"]
+   ["τὴν" "het"]
+   ["πίστιν" "geloof"]
+   ["ἥν" "dat"]
+   ["ποτε" "eertijds"]
+   ["ἐπόρθει," "verwoestte"]],
+  24
+  [["καὶ" "en"]
+   ["ἐδόξαζον" "verheerlijkten"]
+   ["ἐν" "in"]
+   ["ἐμοὶ" "mij"]
+   ["τὸν" "de"]
+   ["θεόν." "God"]]}}

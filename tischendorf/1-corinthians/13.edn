@@ -1,0 +1,239 @@
+{:lang :nl,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "als"]
+   ["ταῖς" "de"]
+   ["γλώσσαις" "talen"]
+   ["τῶν" "van de"]
+   ["ἀνθρώπων" "mensen"]
+   ["λαλῶ" "spreek ik"]
+   ["καὶ" "en"]
+   ["τῶν" "van de"]
+   ["ἀγγέλων," "engelen"]
+   ["ἀγάπην" "liefde"]
+   ["δὲ" "maar"]
+   ["μὴ" "niet"]
+   ["ἔχω," "heb"]
+   ["γέγονα" "ben ik geworden"]
+   ["χαλκὸς" "klinkend koper"]
+   ["ἠχῶν" "weergalmend"]
+   ["ἢ" "of"]
+   ["κύμβαλον" "bekken"]
+   ["ἀλαλάζον." "luid klinkend"]],
+  2
+  [["καὶ" "en"]
+   ["ἐὰν" "als"]
+   ["ἔχω" "ik heb"]
+   ["προφητείαν" "profetie"]
+   ["καὶ" "en"]
+   ["εἰδῶ" "ik weet"]
+   ["τὰ" "de"]
+   ["μυστήρια" "geheimenissen"]
+   ["πάντα" "alle"]
+   ["καὶ" "en"]
+   ["πᾶσαν" "alle"]
+   ["τὴν" "de"]
+   ["γνῶσιν," "kennis"]
+   ["καὶ" "en"]
+   ["ἐὰν" "als"]
+   ["ἔχω" "ik heb"]
+   ["πᾶσαν" "alle"]
+   ["τὴν" "de"]
+   ["πίστιν" "geloof"]
+   ["ὥστε" "zodat"]
+   ["ὄρη" "bergen"]
+   ["μεθιστάναι," "te verzetten"]
+   ["ἀγάπην" "liefde"]
+   ["δὲ" "maar"]
+   ["μὴ" "niet"]
+   ["ἔχω," "heb"]
+   ["οὐθέν" "niets"]
+   ["εἰμι." "ben ik"]],
+  3
+  [["καὶ" "en"]
+   ["ἐὰν" "als"]
+   ["ψωμίσω" "ik te eten geef"]
+   ["πάντα" "alle"]
+   ["τὰ" "de"]
+   ["ὑπάρχοντά" "bezittingen"]
+   ["μου," "van mij"]
+   ["καὶ" "en"]
+   ["ἐὰν" "als"]
+   ["παραδῶ" "ik overgeef"]
+   ["τὸ" "het"]
+   ["σῶμά" "lichaam"]
+   ["μου" "van mij"]
+   ["ἵνα" "opdat"]
+   ["καυθήσομαι," "ik verbrand zal worden"]
+   ["ἀγάπην" "liefde"]
+   ["δὲ" "maar"]
+   ["μὴ" "niet"]
+   ["ἔχω," "heb"]
+   ["οὐθὲν" "niets"]
+   ["ὠφελοῦμαι." "word ik gebaat"]],
+  4
+  [["ἡ" "de"]
+   ["ἀγάπη" "liefde"]
+   ["μακροθυμεῖ," "is geduldig"]
+   ["χρηστεύεται" "is weldadig"]
+   ["ἡ" "de"]
+   ["ἀγάπη," "liefde"]
+   ["οὐ" "niet"]
+   ["ζηλοῖ," "ijlst"]
+   ["ἡ" "de"]
+   ["ἀγάπη" "liefde"]
+   ["οὐ" "niet"]
+   ["περπερεύεται," "pronkt"]
+   ["οὐ" "niet"]
+   ["φυσιοῦται," "blaast zich op"]],
+  5
+  [["οὐκ" "niet"]
+   ["ἀσχημονεῖ," "draagt zich onbetamelijk"]
+   ["οὐ" "niet"]
+   ["ζητεῖ" "zoekt"]
+   ["τὰ" "de"]
+   ["ἑαυτῆς," "van haarzelf"]
+   ["οὐ" "niet"]
+   ["παροξύνεται," "wordt verbitterd"]
+   ["οὐ" "niet"]
+   ["λογίζεται" "rekent toe"]
+   ["τὸ" "het"]
+   ["κακόν," "kwaad"]],
+  6
+  [["οὐ" "niet"]
+   ["χαίρει" "verheugt zich"]
+   ["ἐπὶ" "over"]
+   ["τῇ" "de"]
+   ["ἀδικίᾳ," "onrecht"]
+   ["συνχαίρει" "verheugt zich mee"]
+   ["δὲ" "maar"]
+   ["τῇ" "met de"]
+   ["ἀληθείᾳ·" "waarheid"]],
+  7
+  [["πάντα" "alles"]
+   ["στέγει," "bedekt"]
+   ["πάντα" "alles"]
+   ["πιστεύει," "gelooft"]
+   ["πάντα" "alles"]
+   ["ἐλπίζει," "hoopt"]
+   ["πάντα" "alles"]
+   ["ὑπομένει." "verdraagt"]],
+  8
+  [["Ἡ" "De"]
+   ["ἀγάπη" "liefde"]
+   ["οὐδέποτε" "nooit"]
+   ["πίπτει·" "valt"]
+   ["εἴτε" "ofwel"]
+   ["δὲ" "dan"]
+   ["προφητεῖαι," "profetieën"]
+   ["καταργηθήσονται·" "zal buiten werking gesteld worden"]
+   ["εἴτε" "ofwel"]
+   ["γλῶσσαι," "talen"]
+   ["παύσονται·" "zullen ophouden"]
+   ["εἴτε" "ofwel"]
+   ["γνῶσις," "kennis"]
+   ["καταργηθήσεται." "zal buiten werking gesteld worden"]],
+  9
+  [["ἐκ" "uit"]
+   ["μέρους" "deel"]
+   ["γὰρ" "want"]
+   ["γινώσκομεν" "kennen wij"]
+   ["καὶ" "en"]
+   ["ἐκ" "uit"]
+   ["μέρους" "deel"]
+   ["προφητεύομεν·" "profeteren wij"]],
+  10
+  [["ὅταν" "wanneer"]
+   ["δὲ" "maar"]
+   ["ἔλθῃ" "gekomen zal zijn"]
+   ["τὸ" "het"]
+   ["τέλειον," "volmaakte"]
+   ["τὸ" "het"]
+   ["ἐκ" "uit"]
+   ["μέρους" "deel"]
+   ["καταργηθήσεται." "zal buiten werking gesteld worden"]],
+  11
+  [["ὅτε" "toen"]
+   ["ἤμην" "was ik"]
+   ["νήπιος," "een kind"]
+   ["ἐλάλουν" "sprak ik"]
+   ["ὡς" "zoals"]
+   ["νήπιος," "een kind"]
+   ["ἐφρόνουν" "dacht ik"]
+   ["ὡς" "zoals"]
+   ["νήπιος," "een kind"]
+   ["ἐλογιζόμην" "overwoog ik"]
+   ["ὡς" "zoals"]
+   ["νήπιος·" "een kind"]
+   ["ὅτε" "toen"]
+   ["γέγονα" "ben ik geworden"]
+   ["ἀνήρ," "een man"]
+   ["κατήργηκα" "heb ik tenietgedaan"]
+   ["τὰ" "de"]
+   ["τοῦ" "van de"]
+   ["νηπίου." "het kind"]],
+  12
+  [["βλέπομεν" "wij zien"]
+   ["γὰρ" "want"]
+   ["ἄρτι" "nu"]
+   ["δι'" "door"]
+   ["ἐσόπτρου" "een spiegel"]
+   ["ἐν" "in"]
+   ["αἰνίγματι," "een raadsel"]
+   ["τότε" "dan"]
+   ["δὲ" "maar"]
+   ["πρόσωπον" "aangezicht"]
+   ["πρὸς" "tegenover"]
+   ["πρόσωπον·" "aangezicht"]
+   ["ἄρτι" "nu"]
+   ["γινώσκω" "ken ik"]
+   ["ἐκ" "uit"]
+   ["μέρους," "een deel"]
+   ["τότε" "dan"]
+   ["δὲ" "maar"]
+   ["ἐπιγνώσομαι" "zal ik ten volle kennen"]
+   ["καθὼς" "zoals"]
+   ["καὶ" "ook"]
+   ["ἐπεγνώσθην." "ben ik ten volle gekend"]],
+  13
+  [["νυνὶ" "nu"]
+   ["δὲ" "dan"]
+   ["μένει" "blijft"]
+   ["πίστις," "geloof"]
+   ["ἐλπίς," "hoop"]
+   ["ἀγάπη," "liefde"]
+   ["τὰ" "de"]
+   ["τρία" "drie"]
+   ["ταῦτα·" "deze"]
+   ["μείζων" "de grootste"]
+   ["δὲ" "maar"]
+   ["τούτων" "van deze"]
+   ["ἡ" "de"]
+   ["ἀγάπη." "liefde"]]}}

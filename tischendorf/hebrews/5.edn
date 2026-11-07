@@ -1,0 +1,275 @@
+{:lang :nl,
+ :book :hebrews,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "cc403ec0e48806f2a1badcd65a31e3b88c4a41bb63869ccbcd842aebecac3609"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πᾶς" "elke"]
+   ["γὰρ" "want"]
+   ["ἀρχιερεὺς" "hogepriester"]
+   ["ἐξ" "uit"]
+   ["ἀνθρώπων" "mensen"]
+   ["λαμβανόμενος" "genomen wordend"]
+   ["ὑπὲρ" "voor"]
+   ["ἀνθρώπων" "mensen"]
+   ["καθίσταται" "wordt aangesteld"]
+   ["τὰ" "de"]
+   ["πρὸς" "ten opzichte van"]
+   ["τὸν" "de"]
+   ["θεόν," "God"]
+   ["ἵνα" "opdat"]
+   ["προσφέρῃ" "hij offerbrengt"]
+   ["δῶρά" "gaven"]
+   ["τε" "zowel"]
+   ["καὶ" "als"]
+   ["θυσίας" "offers"]
+   ["ὑπὲρ" "voor"]
+   ["ἁμαρτιῶν," "zonden"]],
+  2
+  [["μετριοπαθεῖν" "met mate mee te voelen"]
+   ["δυνάμενος" "in staat zijnd"]
+   ["τοῖς" "de"]
+   ["ἀγνοοῦσιν" "onwetenden"]
+   ["καὶ" "en"]
+   ["πλανωμένοις," "dwalenden"]
+   ["ἐπεὶ" "daar"]
+   ["καὶ" "ook"]
+   ["αὐτὸς" "zelf"]
+   ["περίκειται" "is omgeven"]
+   ["ἀσθένειαν," "door zwakheid"]],
+  3
+  [["καὶ" "en"]
+   ["δι'" "wegens"]
+   ["αὐτὴν" "die"]
+   ["ὀφείλει" "is hij verplicht"]
+   ["καθὼς" "zoals"]
+   ["περὶ" "voor"]
+   ["τοῦ" "de"]
+   ["λαοῦ" "het volk"]
+   ["οὕτως" "zo"]
+   ["καὶ" "ook"]
+   ["περὶ" "voor"]
+   ["ἑαυτοῦ" "zichzelf"]
+   ["προσφέρειν" "te offeren"]
+   ["περὶ" "voor"]
+   ["ἁμαρτιῶν." "zonden"]],
+  4
+  [["καὶ" "en"]
+   ["οὐχ" "niet"]
+   ["ἑαυτῷ" "voor zichzelf"]
+   ["τις" "iemand"]
+   ["λαμβάνει" "neemt"]
+   ["τὴν" "de"]
+   ["τιμήν," "eer"]
+   ["ἀλλὰ" "maar"]
+   ["καλούμενος" "wordend geroepen"]
+   ["ὑπὸ" "door"]
+   ["τοῦ" "de"]
+   ["θεοῦ," "God"]
+   ["καθώσπερ" "precies zoals"]
+   ["καὶ" "ook"]
+   ["Ἀαρών." "Aäron"]],
+  5
+  [["οὕτως" "zo"]
+   ["καὶ" "ook"]
+   ["ὁ" "de"]
+   ["Χριστὸς" "Christus"]
+   ["οὐχ" "niet"]
+   ["ἑαυτὸν" "zichzelf"]
+   ["ἐδόξασεν" "verheerlijkte"]
+   ["γενηθῆναι" "om te worden"]
+   ["ἀρχιερέα," "hogepriester"]
+   ["ἀλλ'" "maar"]
+   ["ὁ" "die"]
+   ["λαλήσας" "gesproken hebbende"]
+   ["πρὸς" "tot"]
+   ["αὐτόν," "hem"]
+   ["υἱός" "zoon"]
+   ["μου" "van mij"]
+   ["εἶ" "bent u"]
+   ["σύ," "u"]
+   ["ἐγὼ" "ik"]
+   ["σήμερον" "heden"]
+   ["γεγέννηκά" "heb ik u verwekt"]
+   ["σε·" "u"]],
+  6
+  [["καθὼς" "zoals"]
+   ["καὶ" "ook"]
+   ["ἐν" "in"]
+   ["ἑτέρῳ" "een ander"]
+   ["λέγει," "zegt hij"]
+   ["σὺ" "u"]
+   ["ἱερεὺς" "priester"]
+   ["εἰς" "tot"]
+   ["τὸν" "de"]
+   ["αἰῶνα" "eeuwigheid"]
+   ["κατὰ" "naar"]
+   ["τὴν" "de"]
+   ["τάξιν" "orde"]
+   ["Μελχισέδεκ." "Melchisedek"]],
+  7
+  [["ὃς" "die"]
+   ["ἐν" "in"]
+   ["ταῖς" "de"]
+   ["ἡμέραις" "dagen"]
+   ["τῆς" "van de"]
+   ["σαρκὸς" "vlees"]
+   ["αὐτοῦ," "van hem"]
+   ["δεήσεις" "smekingen"]
+   ["τε" "zowel"]
+   ["καὶ" "als"]
+   ["ἱκετηρίας" "bederoepen"]
+   ["πρὸς" "tot"]
+   ["τὸν" "de"]
+   ["δυνάμενον" "macht hebbende"]
+   ["σῴζειν" "te redden"]
+   ["αὐτὸν" "hem"]
+   ["ἐκ" "uit"]
+   ["θανάτου" "de dood"]
+   ["μετὰ" "met"]
+   ["κραυγῆς" "geroep"]
+   ["ἰσχυρᾶς" "krachtig"]
+   ["καὶ" "en"]
+   ["δακρύων" "tranen"]
+   ["προσενέγκας" "gebracht hebbende"]
+   ["καὶ" "en"]
+   ["εἰσακουσθεὶς" "verhoord wordend"]
+   ["ἀπὸ" "wegens"]
+   ["τῆς" "de"]
+   ["εὐλαβείας," "ontzag"]],
+  8
+  [["καίπερ" "hoewel"]
+   ["ὢν" "zijnd"]
+   ["υἱὸς" "zoon"]
+   ["ἔμαθεν" "leerde hij"]
+   ["ἀφ'" "van"]
+   ["ὧν" "wat hij"]
+   ["ἔπαθεν" "leed hij"]
+   ["τὴν" "de"]
+   ["ὑπακοήν·" "gehoorzaamheid"]],
+  9
+  [["καὶ" "en"]
+   ["τελειωθεὶς" "volmaakt geworden"]
+   ["ἐγένετο" "werd hij"]
+   ["πᾶσιν" "allen"]
+   ["τοῖς" "de"]
+   ["ὑπακούουσιν" "hem gehoorzamenden"]
+   ["αὐτῷ" "aan hem"]
+   ["αἴτιος" "oorzaak"]
+   ["σωτηρίας" "van heil"]
+   ["αἰωνίου," "eeuwig"]],
+  10
+  [["προσαγορευθεὶς" "aangesproken"]
+   ["ὑπὸ" "door"]
+   ["τοῦ" "de"]
+   ["θεοῦ" "God"]
+   ["ἀρχιερεὺς" "hogepriester"]
+   ["κατὰ" "volgens"]
+   ["τὴν" "de"]
+   ["τάξιν" "orde"]
+   ["Μελχισέδεκ." "Melchisedek"]],
+  11
+  [["Περὶ" "over"]
+   ["οὗ" "wie"]
+   ["πολὺς" "veel"]
+   ["ἡμῖν" "ons"]
+   ["ὁ" "de"]
+   ["λόγος" "rede"]
+   ["καὶ" "en"]
+   ["δυσερμήνευτος" "moeilijk uiteen te zetten"]
+   ["λέγειν," "te zeggen"]
+   ["ἐπεὶ" "daar"]
+   ["νωθροὶ" "traag"]
+   ["γεγόνατε" "jullie geworden zijn"]
+   ["ταῖς" "de"]
+   ["ἀκοαῖς." "oren"]],
+  12
+  [["καὶ" "en"]
+   ["γὰρ" "immers"]
+   ["ὀφείλοντες" "verplicht zijnde"]
+   ["εἶναι" "te zijn"]
+   ["διδάσκαλοι" "leraren"]
+   ["διὰ" "door"]
+   ["τὸν" "de"]
+   ["χρόνον," "tijd"]
+   ["πάλιν" "opnieuw"]
+   ["χρείαν" "nodig"]
+   ["ἔχετε" "hebben jullie"]
+   ["τοῦ" "het"]
+   ["διδάσκειν" "onderwijzen"]
+   ["ὑμᾶς" "jullie"]
+   ["τινὰ" "enige"]
+   ["τὰ" "de"]
+   ["στοιχεῖα" "grondbeginselen"]
+   ["τῆς" "van de"]
+   ["ἀρχῆς" "begin"]
+   ["τῶν" "van de"]
+   ["λογίων" "uitspraken"]
+   ["τοῦ" "van de"]
+   ["θεοῦ," "God"]
+   ["καὶ" "en"]
+   ["γεγόνατε" "jullie geworden zijn"]
+   ["χρείαν" "nodig"]
+   ["ἔχοντες" "hebbende"]
+   ["γάλακτος," "melk"]
+   ["οὐ" "niet"]
+   ["στερεᾶς" "vaste"]
+   ["τροφῆς." "voedsel"]],
+  13
+  [["πᾶς" "een ieder"]
+   ["γὰρ" "immers"]
+   ["ὁ" "die"]
+   ["μετέχων" "deelnemend"]
+   ["γάλακτος" "melk"]
+   ["ἄπειρος" "onervaren"]
+   ["λόγου" "woord"]
+   ["δικαιοσύνης," "gerechtigheid"]
+   ["νήπιος" "een klein kind"]
+   ["γάρ" "immers"]
+   ["ἐστιν·" "is"]],
+  14
+  [["τελείων" "volwassenen"]
+   ["δέ" "maar"]
+   ["ἐστιν" "is"]
+   ["ἡ" "de"]
+   ["στερεὰ" "vaste"]
+   ["τροφή," "voedsel"]
+   ["τῶν" "van de"]
+   ["διὰ" "door"]
+   ["τὴν" "de"]
+   ["ἕξιν" "gewoonte"]
+   ["τὰ" "de"]
+   ["αἰσθητήρια" "zintuigen"]
+   ["γεγυμνασμένα" "geoefend"]
+   ["ἐχόντων" "hebbende"]
+   ["πρὸς" "tot"]
+   ["διάκρισιν" "onderscheiding"]
+   ["καλοῦ" "goed"]
+   ["τε" "èn"]
+   ["καὶ" "en"]
+   ["κακοῦ." "kwaad"]]}}

@@ -1,0 +1,429 @@
+{:lang :nl,
+ :book :romans,
+ :chapter 6,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "1943759840a3e46c31c41a3bb84cc11618092ec5d4f644250fb514acddb8380a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τί" "wat"]
+   ["οὖν" "dan"]
+   ["ἐροῦμεν;" "zullen wij zeggen"]
+   ["ἐπιμένωμεν" "blijven wij in"]
+   ["τῇ" "de"]
+   ["ἁμαρτίᾳ," "zonde"]
+   ["ἵνα" "opdat"]
+   ["ἡ" "de"]
+   ["χάρις" "genade"]
+   ["πλεονάσῃ;" "toeneemt"]],
+  2
+  [["μὴ" "geenszins"]
+   ["γένοιτο·" "moge het niet zijn"]
+   ["οἵτινες" "wij die"]
+   ["ἀπεθάνομεν" "gestorven zijn"]
+   ["τῇ" "de"]
+   ["ἁμαρτίᾳ," "zonde"]
+   ["πῶς" "hoe"]
+   ["ἔτι" "nog"]
+   ["ζήσομεν" "zullen wij leven"]
+   ["ἐν" "in"]
+   ["αὐτῇ;" "haar"]],
+  3
+  [["ἢ" "of"]
+   ["ἀγνοεῖτε" "weten jullie niet"]
+   ["ὅτι" "dat"]
+   ["ὅσοι" "zovelen als"]
+   ["ἐβαπτίσθημεν" "gedoopt zijn"]
+   ["εἰς" "in"]
+   ["Χριστὸν" "Christus"]
+   ["Ἰησοῦν" "Jezus"]
+   ["εἰς" "in"]
+   ["τὸν" "de"]
+   ["θάνατον" "dood"]
+   ["αὐτοῦ" "van hem"]
+   ["ἐβαπτίσθημεν;" "zijn gedoopt"]],
+  4
+  [["συνετάφημεν" "zijn wij mede begraven"]
+   ["οὖν" "dan"]
+   ["αὐτῷ" "met hem"]
+   ["διὰ" "door"]
+   ["τοῦ" "het"]
+   ["βαπτίσματος" "doopsel"]
+   ["εἰς" "in"]
+   ["τὸν" "de"]
+   ["θάνατον," "dood"]
+   ["ἵνα" "opdat"]
+   ["ὥσπερ" "gelijk"]
+   ["ἠγέρθη" "opgewekt is"]
+   ["Χριστὸς" "Christus"]
+   ["ἐκ" "uit"]
+   ["νεκρῶν" "de doden"]
+   ["διὰ" "door"]
+   ["τῆς" "de"]
+   ["δόξης" "heerlijkheid"]
+   ["τοῦ" "van de"]
+   ["πατρός," "Vader"]
+   ["οὕτως" "alzo"]
+   ["καὶ" "ook"]
+   ["ἡμεῖς" "wij"]
+   ["ἐν" "in"]
+   ["καινότητι" "nieuwheid"]
+   ["ζωῆς" "van het leven"]
+   ["περιπατήσωμεν." "zouden wandelen"]],
+  5
+  [["εἰ" "indien"]
+   ["γὰρ" "immers"]
+   ["σύμφυτοι" "mede-gegroeid"]
+   ["γεγόναμεν" "zijn wij geworden"]
+   ["τῷ" "het"]
+   ["ὁμοιώματι" "gelijkenis"]
+   ["τοῦ" "van de"]
+   ["θανάτου" "dood"]
+   ["αὐτοῦ," "van hem"]
+   ["ἀλλὰ" "maar"]
+   ["καὶ" "ook"]
+   ["τῆς" "van de"]
+   ["ἀναστάσεως" "opstanding"]
+   ["ἐσόμεθα·" "zullen wij zijn"]],
+  6
+  [["τοῦτο" "dit"]
+   ["γινώσκοντες," "wetende"]
+   ["ὅτι" "dat"]
+   ["ὁ" "de"]
+   ["παλαιὸς" "oude"]
+   ["ἡμῶν" "onze"]
+   ["ἄνθρωπος" "mens"]
+   ["συνεσταυρώθη," "is medegekruisigd"]
+   ["ἵνα" "opdat"]
+   ["καταργηθῇ" "teniet gedaan worde"]
+   ["τὸ" "het"]
+   ["σῶμα" "lichaam"]
+   ["τῆς" "van de"]
+   ["ἁμαρτίας," "zonde"]
+   ["τοῦ" "om"]
+   ["μηκέτι" "niet langer"]
+   ["δουλεύειν" "te dienen"]
+   ["ἡμᾶς" "ons"]
+   ["τῇ" "de"]
+   ["ἁμαρτίᾳ·" "zonde"]],
+  7
+  [["ὁ" "wie"]
+   ["γὰρ" "immers"]
+   ["ἀποθανὼν" "gestorven zijnde"]
+   ["δεδικαίωται" "is gerechtvaardigd"]
+   ["ἀπὸ" "van"]
+   ["τῆς" "de"]
+   ["ἁμαρτίας." "zonde"]],
+  8
+  [["εἰ" "indien"]
+   ["δὲ" "maar"]
+   ["ἀπεθάνομεν" "gestorven zijn wij"]
+   ["σὺν" "met"]
+   ["Χριστῷ," "Christus"]
+   ["πιστεύομεν" "geloven wij"]
+   ["ὅτι" "dat"]
+   ["καὶ" "ook"]
+   ["συζήσομεν" "zullen wij samenleven"]
+   ["αὐτῷ·" "met hem"]],
+  9
+  [["εἰδότες" "wetende"]
+   ["ὅτι" "dat"]
+   ["Χριστὸς" "Christus"]
+   ["ἐγερθεὶς" "opgewekt"]
+   ["ἐκ" "uit"]
+   ["νεκρῶν" "de doden"]
+   ["οὐκέτι" "niet langer"]
+   ["ἀποθνῄσκει," "sterft"]
+   ["θάνατος" "de dood"]
+   ["αὐτοῦ" "over hem"]
+   ["οὐκέτι" "niet langer"]
+   ["κυριεύει." "heerst"]],
+  10
+  [["ὃ" "wat"]
+   ["γὰρ" "immers"]
+   ["ἀπέθανεν," "stierf"]
+   ["τῇ" "de"]
+   ["ἁμαρτίᾳ" "zonde"]
+   ["ἀπέθανεν" "stierf"]
+   ["ἐφάπαξ·" "eenmaal voor altijd"]
+   ["ὃ" "wat"]
+   ["δὲ" "maar"]
+   ["ζῇ," "leeft"]
+   ["ζῇ" "leeft"]
+   ["τῷ" "de"]
+   ["θεῷ." "God"]],
+  11
+  [["οὕτως" "zo"]
+   ["καὶ" "ook"]
+   ["ὑμεῖς" "jullie"]
+   ["λογίζεσθε" "rekenen jullie"]
+   ["ἑαυτοὺς" "jezelf"]
+   ["εἶναι" "te zijn"]
+   ["νεκροὺς" "dood"]
+   ["μὲν" "wel"]
+   ["τῇ" "de"]
+   ["ἁμαρτίᾳ" "zonde"]
+   ["ζῶντας" "levend"]
+   ["δὲ" "maar"]
+   ["τῷ" "de"]
+   ["θεῷ" "God"]
+   ["ἐν" "in"]
+   ["Χριστῷ" "Christus"]
+   ["Ἰησοῦ." "Jezus"]],
+  12
+  [["μὴ" "niet"]
+   ["οὖν" "dan"]
+   ["βασιλευέτω" "moet heersen"]
+   ["ἡ" "de"]
+   ["ἁμαρτία" "zonde"]
+   ["ἐν" "in"]
+   ["τῷ" "het"]
+   ["θνητῷ" "sterfelijke"]
+   ["ὑμῶν" "jullie"]
+   ["σώματι" "lichaam"]
+   ["εἰς" "tot"]
+   ["τὸ" "het"]
+   ["ὑπακούειν" "gehoorzamen"]
+   ["ταῖς" "de"]
+   ["ἐπιθυμίαις" "begeerten"]
+   ["αὐτοῦ," "ervan"]],
+  13
+  [["μηδὲ" "en ook niet"]
+   ["παριστάνετε" "stelt niet aanwijst"]
+   ["τὰ" "de"]
+   ["μέλη" "leden"]
+   ["ὑμῶν" "jullie"]
+   ["ὅπλα" "wapens"]
+   ["ἀδικίας" "van onrecht"]
+   ["τῇ" "de"]
+   ["ἁμαρτίᾳ," "zonde"]
+   ["ἀλλὰ" "maar"]
+   ["παραστήσατε" "stelt aan"]
+   ["ἑαυτοὺς" "jezelf"]
+   ["τῷ" "de"]
+   ["θεῷ" "God"]
+   ["ὡσεὶ" "als"]
+   ["ἐκ" "uit"]
+   ["νεκρῶν" "doden"]
+   ["ζῶντας" "levend"]
+   ["καὶ" "en"]
+   ["τὰ" "de"]
+   ["μέλη" "leden"]
+   ["ὑμῶν" "jullie"]
+   ["ὅπλα" "wapens"]
+   ["δικαιοσύνης" "van gerechtigheid"]
+   ["τῷ" "de"]
+   ["θεῷ·" "God"]],
+  14
+  [["ἁμαρτία" "de zonde"]
+   ["γὰρ" "want"]
+   ["ὑμῶν" "jullie"]
+   ["οὐ" "niet"]
+   ["κυριεύσει," "zal heersen"]
+   ["οὐ" "niet"]
+   ["γάρ" "want"]
+   ["ἐστε" "zijn jullie"]
+   ["ὑπὸ" "onder"]
+   ["νόμον" "wet"]
+   ["ἀλλὰ" "maar"]
+   ["ὑπὸ" "onder"]
+   ["χάριν." "genade"]],
+  15
+  [["Τί" "wat"]
+   ["οὖν;" "dan"]
+   ["ἁμαρτήσωμεν" "zullen wij zondigen"]
+   ["ὅτι" "omdat"]
+   ["οὐκ" "niet"]
+   ["ἐσμὲν" "zijn wij"]
+   ["ὑπὸ" "onder"]
+   ["νόμον" "wet"]
+   ["ἀλλὰ" "maar"]
+   ["ὑπὸ" "onder"]
+   ["χάριν;" "genade"]
+   ["μὴ" "moge het"]
+   ["γένοιτο." "niet zijn"]],
+  16
+  [["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["ᾧ" "aan wie"]
+   ["παριστάνετε" "stellen jullie aanwijzend"]
+   ["ἑαυτοὺς" "jezelf"]
+   ["δούλους" "als slaven"]
+   ["εἰς" "tot"]
+   ["ὑπακοήν," "gehoorzaamheid"]
+   ["δοῦλοί" "slaven"]
+   ["ἐστε" "zijn jullie"]
+   ["ᾧ" "aan wie"]
+   ["ὑπακούετε," "gehoorzamen jullie"]
+   ["ἤτοι" "ofwel"]
+   ["ἁμαρτίας" "van de zonde"]
+   ["εἰς" "tot"]
+   ["θάνατον" "dood"]
+   ["ἢ" "of"]
+   ["ὑπακοῆς" "van gehoorzaamheid"]
+   ["εἰς" "tot"]
+   ["δικαιοσύνην;" "gerechtigheid"]],
+  17
+  [["χάρις" "genade"]
+   ["δὲ" "maar"]
+   ["τῷ" "de"]
+   ["θεῷ" "God"]
+   ["ὅτι" "dat"]
+   ["ἦτε" "waren jullie"]
+   ["δοῦλοι" "slaven"]
+   ["τῆς" "van de"]
+   ["ἁμαρτίας" "zonde"]
+   ["ὑπηκούσατε" "zijn jullie gehoorzaam geweest"]
+   ["δὲ" "maar"]
+   ["ἐκ" "uit"]
+   ["καρδίας" "hart"]
+   ["εἰς" "tot"]
+   ["ὃν" "welke"]
+   ["παρεδόθητε" "zijn jullie overgeleverd"]
+   ["τύπον" "vorm"]
+   ["διδαχῆς," "van lering"]],
+  18
+  [["ἐλευθερωθέντες" "vrijgemaakt"]
+   ["δὲ" "maar"]
+   ["ἀπὸ" "van"]
+   ["τῆς" "de"]
+   ["ἁμαρτίας" "zonde"]
+   ["ἐδουλώθητε" "zijn jullie slaven geworden"]
+   ["τῇ" "de"]
+   ["δικαιοσύνῃ·" "gerechtigheid"]],
+  19
+  [["ἀνθρώπινον" "menselijk"]
+   ["λέγω" "ik zeg"]
+   ["διὰ" "vanwege"]
+   ["τὴν" "de"]
+   ["ἀσθένειαν" "zwakheid"]
+   ["τῆς" "van de"]
+   ["σαρκὸς" "vlees"]
+   ["ὑμῶν." "jullie"]
+   ["ὥσπερ" "evenals"]
+   ["γὰρ" "want"]
+   ["παρεστήσατε" "jullie stelden beschikbaar"]
+   ["τὰ" "de"]
+   ["μέλη" "leden"]
+   ["ὑμῶν" "jullie"]
+   ["δοῦλα" "als slaven"]
+   ["τῇ" "aan de"]
+   ["ἀκαθαρσίᾳ" "onreinheid"]
+   ["καὶ" "en"]
+   ["τῇ" "aan de"]
+   ["ἀνομίᾳ" "wetteloosheid"]
+   ["εἰς" "tot"]
+   ["τὴν" "de"]
+   ["ἀνομίαν," "wetteloosheid"]
+   ["οὕτως" "zo"]
+   ["νῦν" "nu"]
+   ["παραστήσατε" "stelt beschikbaar"]
+   ["τὰ" "de"]
+   ["μέλη" "leden"]
+   ["ὑμῶν" "jullie"]
+   ["δοῦλα" "als slaven"]
+   ["τῇ" "aan de"]
+   ["δικαιοσύνῃ" "gerechtigheid"]
+   ["εἰς" "tot"]
+   ["ἁγιασμόν." "heiliging"]],
+  20
+  [["ὅτε" "toen"]
+   ["γὰρ" "want"]
+   ["δοῦλοι" "slaven"]
+   ["ἦτε" "jullie waren"]
+   ["τῆς" "van de"]
+   ["ἁμαρτίας," "zonde"]
+   ["ἐλεύθεροι" "vrij"]
+   ["ἦτε" "waren jullie"]
+   ["τῇ" "van de"]
+   ["δικαιοσύνῃ." "gerechtigheid"]],
+  21
+  [["τίνα" "wat voor"]
+   ["οὖν" "dan"]
+   ["καρπὸν" "vrucht"]
+   ["εἴχετε" "hadden jullie"]
+   ["τότε" "toen"]
+   ["ἐφ'" "bij"]
+   ["οἷς" "die dingen"]
+   ["νῦν" "nu"]
+   ["ἐπαισχύνεσθε;" "schamen jullie je"]
+   ["τὸ" "het"]
+   ["γὰρ" "want"]
+   ["τέλος" "einde"]
+   ["ἐκείνων" "van die"]
+   ["θάνατος." "dood"]],
+  22
+  [["νυνὶ" "nu"]
+   ["δέ," "maar"]
+   ["ἐλευθερωθέντες" "bevrijd"]
+   ["ἀπὸ" "van"]
+   ["τῆς" "de"]
+   ["ἁμαρτίας" "zonde"]
+   ["δουλωθέντες" "slaaf gemaakt"]
+   ["δὲ" "en"]
+   ["τῷ" "aan de"]
+   ["θεῷ," "God"]
+   ["ἔχετε" "hebben jullie"]
+   ["τὸν" "de"]
+   ["καρπὸν" "vrucht"]
+   ["ὑμῶν" "jullie"]
+   ["εἰς" "tot"]
+   ["ἁγιασμόν," "heiliging"]
+   ["τὸ" "het"]
+   ["δὲ" "maar"]
+   ["τέλος" "einde"]
+   ["ζωὴν" "leven"]
+   ["αἰώνιον." "eeuwig"]],
+  23
+  [["τὰ" "de"]
+   ["γὰρ" "want"]
+   ["ὀψώνια" "soldij"]
+   ["τῆς" "van de"]
+   ["ἁμαρτίας" "zonde"]
+   ["θάνατος," "dood"]
+   ["τὸ" "het"]
+   ["δὲ" "maar"]
+   ["χάρισμα" "genadegeschenk"]
+   ["τοῦ" "van de"]
+   ["θεοῦ" "God"]
+   ["ζωὴ" "leven"]
+   ["αἰώνιος" "eeuwig"]
+   ["ἐν" "in"]
+   ["Χριστῷ" "Christus"]
+   ["Ἰησοῦ" "Jezus"]
+   ["τῷ" "de"]
+   ["κυρίῳ" "Heer"]
+   ["ἡμῶν." "onze"]]}}

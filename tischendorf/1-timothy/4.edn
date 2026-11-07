@@ -1,0 +1,269 @@
+{:lang :nl,
+ :book :1-timothy,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τὸ" "het"]
+   ["δὲ" "maar"]
+   ["πνεῦμα" "de Geest"]
+   ["ῥητῶς" "duidelijk"]
+   ["λέγει" "zegt"]
+   ["ὅτι" "dat"]
+   ["ἐν" "in"]
+   ["ὑστέροις" "latere"]
+   ["καιροῖς" "tijden"]
+   ["ἀποστήσονταί" "zullen afvallen"]
+   ["τινες" "sommigen"]
+   ["τῆς" "de"]
+   ["πίστεως," "geloofs"]
+   ["προσέχοντες" "lettend op"]
+   ["πνεύμασιν" "geesten"]
+   ["πλάνοις" "verleidende"]
+   ["καὶ" "en"]
+   ["διδασκαλίαις" "leren"]
+   ["δαιμονίων," "van demonen"]],
+  2
+  [["ἐν" "in"]
+   ["ὑποκρίσει" "geveinsdheid"]
+   ["ψευδολόγων," "van leugensprekers"]
+   ["κεκαυστηριασμένων" "gebrandmerkt"]
+   ["τὴν" "de"]
+   ["ἰδίαν" "eigen"]
+   ["συνείδησιν," "geweten"]],
+  3
+  [["κωλυόντων" "die verbieden"]
+   ["γαμεῖν," "te trouwen"]
+   ["ἀπέχεσθαι" "zich te onthouden van"]
+   ["βρωμάτων" "spijzen"]
+   ["ἃ" "die"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["ἔκτισεν" "schiep"]
+   ["εἰς" "tot"]
+   ["μετάλημψιν" "aanneming"]
+   ["μετὰ" "met"]
+   ["εὐχαριστίας" "dankzegging"]
+   ["τοῖς" "voor"]
+   ["πιστοῖς" "gelovigen"]
+   ["καὶ" "en"]
+   ["ἐπεγνωκόσι" "die ten volle kennen"]
+   ["τὴν" "de"]
+   ["ἀλήθειαν." "waarheid"]],
+  4
+  [["ὅτι" "want"]
+   ["πᾶν" "alles"]
+   ["κτίσμα" "schepsel"]
+   ["θεοῦ" "van God"]
+   ["καλόν," "goed"]
+   ["καὶ" "en"]
+   ["οὐδὲν" "niets"]
+   ["ἀπόβλητον" "verwerpelijk"]
+   ["μετὰ" "met"]
+   ["εὐχαριστίας" "dankzegging"]
+   ["λαμβανόμενον," "wordt aangenomen"]],
+  5
+  [["ἁγιάζεται" "wordt geheiligd"]
+   ["γὰρ" "want"]
+   ["διὰ" "door"]
+   ["λόγου" "woord"]
+   ["θεοῦ" "van God"]
+   ["καὶ" "en"]
+   ["ἐντεύξεως." "gebed"]],
+  6
+  [["ταῦτα" "deze dingen"]
+   ["ὑποτιθέμενος" "voorhoudend"]
+   ["τοῖς" "aan de"]
+   ["ἀδελφοῖς" "broeders"]
+   ["καλὸς" "goed"]
+   ["ἔσῃ" "zult zijn"]
+   ["διάκονος" "dienaar"]
+   ["Χριστοῦ" "van Christus"]
+   ["Ἰησοῦ," "Jezus"]
+   ["ἐντρεφόμενος" "gevoed"]
+   ["τοῖς" "met de"]
+   ["λόγοις" "woorden"]
+   ["τῆς" "van het"]
+   ["πίστεως" "geloof"]
+   ["καὶ" "en"]
+   ["τῆς" "van de"]
+   ["καλῆς" "goede"]
+   ["διδασκαλίας" "leer"]
+   ["ᾗ" "welke"]
+   ["παρηκολούθηκας·" "nauwgezet gevolgd hebt"]],
+  7
+  [["τοὺς" "de"]
+   ["δὲ" "maar"]
+   ["βεβήλους" "onheilige"]
+   ["καὶ" "en"]
+   ["γραώδεις" "oudejaarsvrouwenachtige"]
+   ["μύθους" "fabels"]
+   ["παραιτοῦ." "wijs af"]
+   ["γύμναζε" "oefen"]
+   ["δὲ" "maar"]
+   ["σεαυτὸν" "jezelf"]
+   ["πρὸς" "tot"]
+   ["εὐσέβειαν·" "godsvrucht"]],
+  8
+  [["ἡ" "de"]
+   ["γὰρ" "want"]
+   ["σωματικὴ" "lichamelijke"]
+   ["γυμνασία" "oefening"]
+   ["πρὸς" "tot"]
+   ["ὀλίγον" "weinig"]
+   ["ἐστὶν" "is"]
+   ["ὠφέλιμος," "nut"]
+   ["ἡ" "de"]
+   ["δὲ" "maar"]
+   ["εὐσέβεια" "godsvrucht"]
+   ["πρὸς" "tot"]
+   ["πάντα" "alles"]
+   ["ὠφέλιμός" "nut"]
+   ["ἐστιν," "is"]
+   ["ἐπαγγελίαν" "belofte"]
+   ["ἔχουσα" "hebbende"]
+   ["ζωῆς" "van leven"]
+   ["τῆς" "het"]
+   ["νῦν" "tegenwoordige"]
+   ["καὶ" "en"]
+   ["τῆς" "het"]
+   ["μελλούσης." "komende"]],
+  9
+  [["πιστὸς" "betrouwbaar"]
+   ["ὁ" "het"]
+   ["λόγος" "woord"]
+   ["καὶ" "en"]
+   ["πάσης" "alle"]
+   ["ἀποδοχῆς" "aanneming"]
+   ["ἄξιος·" "waardig"]],
+  10
+  [["εἰς" "voor"]
+   ["τοῦτο" "dit"]
+   ["γὰρ" "want"]
+   ["κοπιῶμεν" "arbeiden wij"]
+   ["καὶ" "en"]
+   ["ἀγωνιζόμεθα," "strijden wij"]
+   ["ὅτι" "omdat"]
+   ["ἠλπίκαμεν" "wij gehoopt hebben"]
+   ["ἐπὶ" "op"]
+   ["θεῷ" "God"]
+   ["ζῶντι," "levende"]
+   ["ὅς" "die"]
+   ["ἐστιν" "is"]
+   ["σωτὴρ" "Redder"]
+   ["πάντων" "van alle"]
+   ["ἀνθρώπων," "mensen"]
+   ["μάλιστα" "vooral"]
+   ["πιστῶν." "van gelovigen"]],
+  11
+  [["Παράγγελλε" "beveel"]
+   ["ταῦτα" "deze dingen"]
+   ["καὶ" "en"]
+   ["δίδασκε." "leer"]],
+  12
+  [["μηδείς" "niemand"]
+   ["σου" "jouw"]
+   ["τῆς" "de"]
+   ["νεότητος" "jeugd"]
+   ["καταφρονείτω," "moet verachten"]
+   ["ἀλλὰ" "maar"]
+   ["τύπος" "voorbeeld"]
+   ["γίνου" "word"]
+   ["τῶν" "de"]
+   ["πιστῶν" "gelovigen"]
+   ["ἐν" "in"]
+   ["λόγῳ," "woord"]
+   ["ἐν" "in"]
+   ["ἀναστροφῇ," "levenswandel"]
+   ["ἐν" "in"]
+   ["ἀγάπῃ," "liefde"]
+   ["ἐν" "in"]
+   ["πίστει," "geloof"]
+   ["ἐν" "in"]
+   ["ἁγνείᾳ." "reinheid"]],
+  13
+  [["ἕως" "totdat"]
+   ["ἔρχομαι" "ik kom"]
+   ["πρόσεχε" "houd uw aandacht bij"]
+   ["τῇ" "de"]
+   ["ἀναγνώσει," "voorlezing"]
+   ["τῇ" "de"]
+   ["παρακλήσει," "vermaning"]
+   ["τῇ" "de"]
+   ["διδασκαλίᾳ." "onderricht"]],
+  14
+  [["μὴ" "niet"]
+   ["ἀμέλει" "verwaarloos"]
+   ["τοῦ" "het"]
+   ["ἐν" "in"]
+   ["σοὶ" "jou"]
+   ["χαρίσματος," "genadegave"]
+   ["ὃ" "dat"]
+   ["ἐδόθη" "werd gegeven"]
+   ["σοι" "jou"]
+   ["διὰ" "door"]
+   ["προφητείας" "profetie"]
+   ["μετὰ" "met"]
+   ["ἐπιθέσεως" "oplegging"]
+   ["τῶν" "de"]
+   ["χειρῶν" "handen"]
+   ["τοῦ" "van het"]
+   ["πρεσβυτερίου." "ouderlingenraad"]],
+  15
+  [["ταῦτα" "deze dingen"]
+   ["μελέτα," "overdenk"]
+   ["ἐν" "in"]
+   ["τούτοις" "deze"]
+   ["ἴσθι," "wees"]
+   ["ἵνα" "zodat"]
+   ["σου" "jouw"]
+   ["ἡ" "de"]
+   ["προκοπὴ" "vooruitgang"]
+   ["φανερὰ" "zichtbaar"]
+   ["ᾖ" "is"]
+   ["πᾶσιν." "voor allen"]],
+  16
+  [["ἔπεχε" "let op"]
+   ["σεαυτῷ" "jezelf"]
+   ["καὶ" "en"]
+   ["τῇ" "de"]
+   ["διδασκαλίᾳ·" "onderricht"]
+   ["ἐπίμενε" "volhard in"]
+   ["αὐτοῖς·" "hen"]
+   ["τοῦτο" "dit"]
+   ["γὰρ" "want"]
+   ["ποιῶν" "doend"]
+   ["καὶ" "en"]
+   ["σεαυτὸν" "jezelf"]
+   ["σώσεις" "zal je redden"]
+   ["καὶ" "en"]
+   ["τοὺς" "de"]
+   ["ἀκούοντάς" "hoorders"]
+   ["σου." "jouw"]]}}

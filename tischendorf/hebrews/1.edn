@@ -1,0 +1,298 @@
+{:lang :nl,
+ :book :hebrews,
+ :chapter 1,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "cc403ec0e48806f2a1badcd65a31e3b88c4a41bb63869ccbcd842aebecac3609"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πολυμερῶς" "veelvuldig"]
+   ["καὶ" "en"]
+   ["πολυτρόπως" "op velerlei wijze"]
+   ["πάλαι" "eertijds"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["λαλήσας" "gesproken hebbend"]
+   ["τοῖς" "de"]
+   ["πατράσιν" "vaders"]
+   ["ἐν" "in"]
+   ["τοῖς" "de"]
+   ["προφήταις" "profeten"]
+   ["ἐπ'" "in"]
+   ["ἐσχάτου" "laatste"]
+   ["τῶν" "de"]
+   ["ἡμερῶν" "dagen"]
+   ["τούτων" "dezer"]
+   ["ἐλάλησεν" "sprak Hij"]
+   ["ἡμῖν" "ons"]
+   ["ἐν" "in"]
+   ["υἱῷ," "Zoon"]],
+  2
+  [["ὃν" "wie"]
+   ["ἔθηκεν" "stelde Hij"]
+   ["κληρονόμον" "erfgenaam"]
+   ["πάντων," "van alles"]
+   ["δι'" "door"]
+   ["οὗ" "wie"]
+   ["καὶ" "en"]
+   ["ἐποίησεν" "maakte Hij"]
+   ["τοὺς" "de"]
+   ["αἰῶνας·" "eeuwen"]],
+  3
+  [["ὃς" "die"]
+   ["ὢν" "zijnde"]
+   ["ἀπαύγασμα" "afglans"]
+   ["τῆς" "van de"]
+   ["δόξης" "heerlijkheid"]
+   ["καὶ" "en"]
+   ["χαρακτὴρ" "afdruk"]
+   ["τῆς" "van de"]
+   ["ὑποστάσεως" "wezen"]
+   ["αὐτοῦ," "van Hem"]
+   ["φέρων" "dragend"]
+   ["τε" "ook"]
+   ["τὰ" "de"]
+   ["πάντα" "alle dingen"]
+   ["τῷ" "door het"]
+   ["ῥήματι" "woord"]
+   ["τῆς" "van de"]
+   ["δυνάμεως" "kracht"]
+   ["αὐτοῦ," "van Hem"]
+   ["καθαρισμὸν" "reiniging"]
+   ["τῶν" "van de"]
+   ["ἁμαρτιῶν" "zonden"]
+   ["ποιησάμενος" "verricht hebbend"]
+   ["ἐκάθισεν" "zat Hij"]
+   ["ἐν" "in"]
+   ["δεξιᾷ" "rechterhand"]
+   ["τῆς" "van de"]
+   ["μεγαλωσύνης" "majesteit"]
+   ["ἐν" "in"]
+   ["ὑψηλοῖς," "hoge"]],
+  4
+  [["τοσούτῳ" "zoveel"]
+   ["κρείττων" "verhevener"]
+   ["γενόμενος" "geworden zijnde"]
+   ["τῶν" "dan de"]
+   ["ἀγγέλων" "engelen"]
+   ["ὅσῳ" "voor zover"]
+   ["διαφορώτερον" "uitnemender"]
+   ["παρ'" "dan"]
+   ["αὐτοὺς" "hen"]
+   ["κεκληρονόμηκεν" "geërfd heeft"]
+   ["ὄνομα." "naam"]],
+  5
+  [["τίνι" "aan wie"]
+   ["γὰρ" "want"]
+   ["εἶπέν" "zei Hij"]
+   ["ποτε" "ooit"]
+   ["τῶν" "van de"]
+   ["ἀγγέλων," "engelen"]
+   ["υἱός" "Zoon"]
+   ["μου" "van Mij"]
+   ["εἶ" "bent U"]
+   ["σύ," "U"]
+   ["ἐγὼ" "Ik"]
+   ["σήμερον" "heden"]
+   ["γεγέννηκά" "heb verwekt"]
+   ["σε;" "U"]
+   ["καὶ" "en"]
+   ["πάλιν," "weer"]
+   ["ἐγὼ" "Ik"]
+   ["ἔσομαι" "zal zijn"]
+   ["αὐτῷ" "voor Hem"]
+   ["εἰς" "tot"]
+   ["πατέρα," "vader"]
+   ["καὶ" "en"]
+   ["αὐτὸς" "Hij"]
+   ["ἔσται" "zal zijn"]
+   ["μοι" "voor Mij"]
+   ["εἰς" "tot"]
+   ["υἱόν;" "zoon"]],
+  6
+  [["ὅταν" "wanneer"]
+   ["δὲ" "echter"]
+   ["πάλιν" "weer"]
+   ["εἰσαγάγῃ" "Hij binnenbrengt"]
+   ["τὸν" "de"]
+   ["πρωτότοκον" "eerstgeborene"]
+   ["εἰς" "in"]
+   ["τὴν" "de"]
+   ["οἰκουμένην," "wereld"]
+   ["λέγει," "zegt Hij"]
+   ["καὶ" "en"]
+   ["προσκυνησάτωσαν" "laten aanbidden"]
+   ["αὐτῷ" "Hem"]
+   ["πάντες" "alle"]
+   ["ἄγγελοι" "engelen"]
+   ["θεοῦ." "van God"]],
+  7
+  [["καὶ" "en"]
+   ["πρὸς" "tot"]
+   ["μὲν" "wel"]
+   ["τοὺς" "de"]
+   ["ἀγγέλους" "engelen"]
+   ["λέγει," "zegt Hij"]
+   ["ὁ" "die"]
+   ["ποιῶν" "makende"]
+   ["τοὺς" "de"]
+   ["ἀγγέλους" "engelen"]
+   ["αὐτοῦ" "van Hem"]
+   ["πνεύματα," "winden"]
+   ["καὶ" "en"]
+   ["τοὺς" "de"]
+   ["λειτουργοὺς" "dienaren"]
+   ["αὐτοῦ" "van Hem"]
+   ["πυρὸς" "vuur"]
+   ["φλόγα·" "vlam"]],
+  8
+  [["πρὸς" "tot"]
+   ["δὲ" "maar"]
+   ["τὸν" "de"]
+   ["υἱόν," "zoon"]
+   ["ὁ" "de"]
+   ["θρόνος" "troon"]
+   ["σου," "van u"]
+   ["ὁ" "de"]
+   ["θεός," "God"]
+   ["εἰς" "tot"]
+   ["τὸν" "de"]
+   ["αἰῶνα" "eeuw"]
+   ["τοῦ" "van de"]
+   ["αἰῶνος," "eeuw"]
+   ["καὶ" "en"]
+   ["ἡ" "de"]
+   ["ῥάβδος" "scepter"]
+   ["τῆς" "van de"]
+   ["εὐθύτητος" "rechtheid"]
+   ["ῥάβδος" "scepter"]
+   ["τῆς" "van de"]
+   ["βασιλείας" "koninkrijk"]
+   ["σου." "van u"]],
+  9
+  [["ἠγάπησας" "u hebt liefgehad"]
+   ["δικαιοσύνην" "gerechtigheid"]
+   ["καὶ" "en"]
+   ["ἐμίσησας" "u hebt gehaat"]
+   ["ἀδικίαν·" "onrecht"]
+   ["διὰ" "daarom"]
+   ["τοῦτο" "dit"]
+   ["ἔχρισέν" "heeft gezalfd"]
+   ["σε" "u"]
+   ["ὁ" "de"]
+   ["θεός," "God"]
+   ["ὁ" "de"]
+   ["θεός" "God"]
+   ["σου," "van u"]
+   ["ἔλαιον" "olie"]
+   ["ἀγαλλιάσεως" "van jubel"]
+   ["παρὰ" "boven"]
+   ["τοὺς" "de"]
+   ["μετόχους" "mededeelgenoten"]
+   ["σου·" "van u"]],
+  10
+  [["καί," "en"]
+   ["σὺ" "gij"]
+   ["κατ'" "aan"]
+   ["ἀρχάς," "begin"]
+   ["κύριε," "Heer"]
+   ["τὴν" "de"]
+   ["γῆν" "aarde"]
+   ["ἐθεμελίωσας," "hebt gegrondvest"]
+   ["καὶ" "en"]
+   ["ἔργα" "werken"]
+   ["τῶν" "van de"]
+   ["χειρῶν" "handen"]
+   ["σού" "van u"]
+   ["εἰσιν" "zijn"]
+   ["οἱ" "de"]
+   ["οὐρανοί·" "hemelen"]],
+  11
+  [["αὐτοὶ" "zijzelf"]
+   ["ἀπολοῦνται," "zullen vergaan"]
+   ["σὺ" "gij"]
+   ["δὲ" "maar"]
+   ["διαμένεις·" "blijft"]
+   ["καὶ" "en"]
+   ["πάντες" "allen"]
+   ["ὡς" "als"]
+   ["ἱμάτιον" "kleed"]
+   ["παλαιωθήσονται," "zullen verouderen"]],
+  12
+  [["καὶ" "en"]
+   ["ὡσεὶ" "als"]
+   ["περιβόλαιον" "een omhulsel"]
+   ["ἀλλάξεις" "zult gij ze veranderen"]
+   ["αὐτούς," "hen"]
+   ["καὶ" "en"]
+   ["ἀλλαγήσονται," "zij zullen veranderd worden"]
+   ["σὺ" "gij"]
+   ["δὲ" "maar"]
+   ["ὁ" "de"]
+   ["αὐτὸς" "dezelfde"]
+   ["εἶ" "bent"]
+   ["καὶ" "en"]
+   ["τὰ" "de"]
+   ["ἔτη" "jaren"]
+   ["σου" "van u"]
+   ["οὐκ" "niet"]
+   ["ἐκλείψουσιν." "zullen eindigen"]],
+  13
+  [["πρὸς" "tot"]
+   ["τίνα" "wie"]
+   ["δὲ" "maar"]
+   ["τῶν" "van de"]
+   ["ἀγγέλων" "engelen"]
+   ["εἴρηκέν" "heeft Hij ooit gezegd"]
+   ["ποτε," "ooit"]
+   ["κάθου" "zit"]
+   ["ἐκ" "aan"]
+   ["δεξιῶν" "rechter"]
+   ["μου" "van mij"]
+   ["ἕως" "totdat"]
+   ["ἂν" "ook"]
+   ["θῶ" "ik zal leggen"]
+   ["τοὺς" "de"]
+   ["ἐχθρούς" "vijanden"]
+   ["σου" "van u"]
+   ["ὑποπόδιον" "een voetbank"]
+   ["τῶν" "voor de"]
+   ["ποδῶν" "voeten"]
+   ["σου;" "van u"]],
+  14
+  [["οὐχὶ" "zijn niet"]
+   ["πάντες" "allen"]
+   ["εἰσὶν" "zij zijn"]
+   ["λειτουργικὰ" "dienende"]
+   ["πνεύματα" "geesten"]
+   ["εἰς" "tot"]
+   ["διακονίαν" "dienst"]
+   ["ἀποστελλόμενα" "uitgezonden"]
+   ["διὰ" "ten behoeve van"]
+   ["τοὺς" "de"]
+   ["μέλλοντας" "die zullen"]
+   ["κληρονομεῖν" "behouden"]
+   ["σωτηρίαν;" "zaligheid"]]}}

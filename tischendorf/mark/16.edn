@@ -1,0 +1,356 @@
+{:lang :nl,
+ :book :mark,
+ :chapter 16,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "a1b3aab2e7bb46e77ddd62704aa3e7d497873150133d0828a2db35aed6be9a5d"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Καὶ" "En"]
+   ["διαγενομένου" "toen verstreken was"]
+   ["τοῦ" "de"]
+   ["σαββάτου" "sabbat"]
+   ["Μαρία" "Maria"]
+   ["ἡ" "de"]
+   ["Μαγδαληνὴ" "Magdalena"]
+   ["καὶ" "en"]
+   ["Μαρία" "Maria"]
+   ["ἡ" "de"]
+   ["Ἰακώβου" "moeder van Jakobus"]
+   ["καὶ" "en"]
+   ["Σαλώμη" "Salome"]
+   ["ἠγόρασαν" "kochten"]
+   ["ἀρώματα," "aromatische kruiden"]
+   ["ἵνα" "opdat"]
+   ["ἐλθοῦσαι" "zouden zij gaan"]
+   ["ἀλείψωσιν" "zouden zij zalven"]
+   ["αὐτόν." "hem"]],
+  2
+  [["καὶ" "En"]
+   ["λίαν" "zeer"]
+   ["πρωῒ" "vroeg in de ochtend"]
+   ["τῇ" "op de"]
+   ["μιᾷ" "eerste"]
+   ["τῶν" "van de"]
+   ["σαββάτων" "sabbatten"]
+   ["ἔρχονται" "komen zij"]
+   ["ἐπὶ" "bij"]
+   ["τὸ" "het"]
+   ["μνῆμα," "graf"]
+   ["ἀνατείλαντος" "toen opgegaan was"]
+   ["τοῦ" "de"]
+   ["ἡλίου." "zon"]],
+  3
+  [["καὶ" "En"]
+   ["ἔλεγον" "zeiden zij"]
+   ["πρὸς" "tot"]
+   ["ἑαυτάς·" "elkaar"]
+   ["τίς" "wie"]
+   ["ἀποκυλίσει" "zal wegrollen"]
+   ["ἡμῖν" "voor ons"]
+   ["τὸν" "de"]
+   ["λίθον" "steen"]
+   ["ἐκ" "uit"]
+   ["τῆς" "de"]
+   ["θύρας" "ingang"]
+   ["τοῦ" "van het"]
+   ["μνημείου;" "graf"]],
+  4
+  [["καὶ" "En"]
+   ["ἀναβλέψασαι" "opkijkend"]
+   ["θεωροῦσιν" "zien zij"]
+   ["ὅτι" "dat"]
+   ["ἀνακεκύλισται" "weggewenteld is"]
+   ["ὁ" "de"]
+   ["λίθος·" "steen"]
+   ["ἦν" "was"]
+   ["γὰρ" "immers"]
+   ["μέγας" "groot"]
+   ["σφόδρα." "zeer"]],
+  5
+  [["καὶ" "En"]
+   ["εἰσελθοῦσαι" "binnengegaan"]
+   ["εἰς" "in"]
+   ["τὸ" "het"]
+   ["μνημεῖον" "graf"]
+   ["εἶδον" "zagen zij"]
+   ["νεανίσκον" "een jongeman"]
+   ["καθήμενον" "zittend"]
+   ["ἐν" "aan"]
+   ["τοῖς" "de"]
+   ["δεξιοῖς" "rechterzijde"]
+   ["περιβεβλημένον" "bekleed"]
+   ["στολὴν" "een lang gewaad"]
+   ["λευκήν," "wit"]
+   ["καὶ" "en"]
+   ["ἐξεθαμβήθησαν." "zij waren diep ontsteld"]],
+  6
+  [["ὁ" "Hij"]
+   ["δὲ" "maar"]
+   ["λέγει" "zegt"]
+   ["αὐταῖς·" "tot hen"]
+   ["μὴ" "niet"]
+   ["ἐκθαμβεῖσθε." "weest ontsteld"]
+   ["Ἰησοῦν" "Jezus"]
+   ["ζητεῖτε" "zoekt gij"]
+   ["τὸν" "de"]
+   ["Ναζαρηνὸν" "Nazarener"]
+   ["τὸν" "de"]
+   ["ἐσταυρωμένον·" "gekruisigde"]
+   ["ἠγέρθη," "hij is opgewekt"]
+   ["οὐκ" "niet"]
+   ["ἔστιν" "is hij"]
+   ["ὧδε·" "hier"]
+   ["ἴδε" "zie"]
+   ["ὁ" "de"]
+   ["τόπος" "plaats"]
+   ["ὅπου" "waar"]
+   ["ἔθηκαν" "zij hem gelegd hebben"]
+   ["αὐτόν." "hem"]],
+  7
+  [["ἀλλὰ" "maar"]
+   ["ὑπάγετε" "gaat heen"]
+   ["εἴπατε" "zegt"]
+   ["τοῖς" "aan de"]
+   ["μαθηταῖς" "leerlingen"]
+   ["αὐτοῦ" "van hem"]
+   ["καὶ" "en"]
+   ["τῷ" "aan"]
+   ["Πέτρῳ" "Petrus"]
+   ["ὅτι" "dat"]
+   ["προάγει" "hij gaat vooruit"]
+   ["ὑμᾶς" "u"]
+   ["εἰς" "naar"]
+   ["τὴν" "de"]
+   ["Γαλιλαίαν·" "Galilea"]
+   ["ἐκεῖ" "daar"]
+   ["αὐτὸν" "hem"]
+   ["ὄψεσθε," "zult gij zien"]
+   ["καθὼς" "zoals"]
+   ["εἶπεν" "hij gezegd heeft"]
+   ["ὑμῖν." "aan u"]],
+  8
+  [["καὶ" "En"]
+   ["ἐξελθοῦσαι" "uitgegaan"]
+   ["ἔφυγον" "vluchtten zij"]
+   ["ἀπὸ" "van"]
+   ["τοῦ" "het"]
+   ["μνημείου·" "graf"]
+   ["εἶχεν" "had"]
+   ["γὰρ" "immers"]
+   ["αὐτὰς" "hen"]
+   ["τρόμος" "beven"]
+   ["καὶ" "en"]
+   ["ἔκστασις," "ontsteltenis"]
+   ["καὶ" "en"]
+   ["οὐδενὶ" "niemand"]
+   ["οὐδὲν" "niets"]
+   ["εἶπον·" "zeiden zij"]
+   ["ἐφοβοῦντο" "waren zij bang"]
+   ["γάρ." "immers"]],
+  9
+  [["Ἀναστὰς" "Opgestaan"]
+   ["δὲ" "nu"]
+   ["πρωῒ" "vroeg in de ochtend"]
+   ["πρώτῃ" "eerste"]
+   ["σαββάτου" "dag van de sabbat"]
+   ["ἐφάνη" "verscheen hij"]
+   ["πρῶτον" "eerst"]
+   ["Μαρίᾳ" "aan Maria"]
+   ["τῇ" "de"]
+   ["Μαγδαληνῇ," "Magdalena"]
+   ["ἀφ'" "uit"]
+   ["ἧς" "wie"]
+   ["ἐκβεβλήκει" "hij uitgeworpen had"]
+   ["ἑπτὰ" "zeven"]
+   ["δαιμόνια." "demonen"]],
+  10
+  [["ἐκείνη" "die"]
+   ["πορευθεῖσα" "weggegaan zijnde"]
+   ["ἀπήγγειλεν" "verkondigde"]
+   ["τοῖς" "de"]
+   ["μετ'" "met"]
+   ["αὐτοῦ" "hem"]
+   ["γενομένοις," "geworden zijnden"]
+   ["πενθοῦσιν" "treurenden"]
+   ["καὶ" "en"]
+   ["κλαίουσιν." "wenenden"]],
+  11
+  [["κἀκεῖνοι" "ook zij"]
+   ["ἀκούσαντες" "gehoord hebbend"]
+   ["ὅτι" "dat"]
+   ["ζῇ" "leeft"]
+   ["καὶ" "en"]
+   ["ἐθεάθη" "gezien was"]
+   ["ὑπ'" "door"]
+   ["αὐτῆς" "haar"]
+   ["ἠπίστησαν." "geloofden niet"]],
+  12
+  [["Μετὰ" "Na"]
+   ["δὲ" "nu"]
+   ["ταῦτα" "deze dingen"]
+   ["δυσὶν" "twee"]
+   ["ἐξ" "uit"]
+   ["αὐτῶν" "hen"]
+   ["περιπατοῦσιν" "wandelen"]
+   ["ἐφανερώθη" "werd geopenbaard"]
+   ["ἐν" "in"]
+   ["ἑτέρᾳ" "andere"]
+   ["μορφῇ," "gedaante"]
+   ["πορευομένοις" "gaande"]
+   ["εἰς" "naar"]
+   ["ἀγρόν." "veld"]],
+  13
+  [["κἀκεῖνοι" "ook zij"]
+   ["ἀπελθόντες" "weggegaan zijnde"]
+   ["ἀπήγγειλαν" "verkondigden"]
+   ["τοῖς" "de"]
+   ["λοιποῖς·" "overigen"]
+   ["οὐδὲ" "noch"]
+   ["ἐκείνοις" "die"]
+   ["ἐπίστευσαν." "geloofden"]],
+  14
+  [["Ὕστερον" "Later"]
+   ["ἀνακειμένοις" "aanzittende"]
+   ["αὐτοῖς" "hen"]
+   ["τοῖς" "de"]
+   ["ἕνδεκα" "elf"]
+   ["ἐφανερώθη," "werd geopenbaard"]
+   ["καὶ" "en"]
+   ["ὠνείδισεν" "verweet"]
+   ["τὴν" "de"]
+   ["ἀπιστίαν" "ongeloof"]
+   ["αὐτῶν" "hun"]
+   ["καὶ" "en"]
+   ["σκληροκαρδίαν," "hardheid van hart"]
+   ["ὅτι" "omdat"]
+   ["τοῖς" "de"]
+   ["θεασαμένοις" "gezien hebbend"]
+   ["αὐτὸν" "hem"]
+   ["ἐγηγερμένον" "opgewekte"]
+   ["οὐκ" "niet"]
+   ["ἐπίστευσαν." "geloofd hadden"]],
+  15
+  [["καὶ" "En"]
+   ["εἶπεν" "zei"]
+   ["αὐτοῖς·" "hen"]
+   ["πορευθέντες" "gegaan zijnde"]
+   ["εἰς" "in"]
+   ["τὸν" "de"]
+   ["κόσμον" "wereld"]
+   ["ἅπαντα" "al"]
+   ["κηρύξατε" "predikt"]
+   ["τὸ" "het"]
+   ["εὐαγγέλιον" "evangelie"]
+   ["πάσῃ" "alle"]
+   ["τῇ" "de"]
+   ["κτίσει." "schepsel"]],
+  16
+  [["ὁ" "Die"]
+   ["πιστεύσας" "gelovend"]
+   ["καὶ" "en"]
+   ["βαπτισθεὶς" "gedoopt zijnde"]
+   ["σωθήσεται," "zal behouden worden"]
+   ["ὁ" "die"]
+   ["δὲ" "maar"]
+   ["ἀπιστήσας" "ongelovend"]
+   ["κατακριθήσεται." "zal veroordeeld worden"]],
+  17
+  [["σημεῖα" "Teken"]
+   ["δὲ" "nu"]
+   ["τοῖς" "de"]
+   ["πιστεύσασιν" "gelovend"]
+   ["ταῦτα" "deze"]
+   ["παρακολουθήσει·" "zal volgen"]
+   ["ἐν" "in"]
+   ["τῷ" "de"]
+   ["ὀνόματί" "naam"]
+   ["μου" "mijn"]
+   ["δαιμόνια" "demonen"]
+   ["ἐκβαλοῦσιν," "zullen uitwerpen"]
+   ["γλώσσαις" "tongen"]
+   ["λαλήσουσιν" "zullen spreken"]
+   ["καιναῖς," "nieuwe"]],
+  18
+  [["ὄφεις" "slangen"]
+   ["ἀροῦσιν," "zullen opnemen"]
+   ["κἂν" "en als"]
+   ["θανάσιμόν" "dodelijk"]
+   ["τι" "iets"]
+   ["πίωσιν" "drinken"]
+   ["οὐ" "niet"]
+   ["μὴ" "zal"]
+   ["αὐτοὺς" "hen"]
+   ["βλάψῃ," "schaden"]
+   ["ἐπὶ" "op"]
+   ["ἀρρώστους" "zieken"]
+   ["χεῖρας" "handen"]
+   ["ἐπιθήσουσιν" "zullen leggen"]
+   ["καὶ" "en"]
+   ["καλῶς" "goed"]
+   ["ἕξουσιν." "zal het hebben"]],
+  19
+  [["ὁ" "De"]
+   ["μὲν" "wel"]
+   ["οὖν" "dan"]
+   ["κύριος" "Heer"]
+   ["μετὰ" "na"]
+   ["τὸ" "het"]
+   ["λαλῆσαι" "spreken"]
+   ["αὐτοῖς" "hen"]
+   ["ἀνελήμφθη" "werd opgenomen"]
+   ["εἰς" "in"]
+   ["τὸν" "de"]
+   ["οὐρανὸν" "hemel"]
+   ["καὶ" "en"]
+   ["ἐκάθισεν" "ging zitten"]
+   ["ἐκ" "aan"]
+   ["δεξιῶν" "rechterhand"]
+   ["τοῦ" "de"]
+   ["θεοῦ." "God"]],
+  20
+  [["ἐκεῖνοι" "Zij"]
+   ["δὲ" "nu"]
+   ["ἐξελθόντες" "uitgegaan zijnde"]
+   ["ἐκήρυξαν" "predikten"]
+   ["πανταχοῦ," "overal"]
+   ["τοῦ" "de"]
+   ["κυρίου" "Heer"]
+   ["συνεργοῦντος" "medewerkende"]
+   ["καὶ" "en"]
+   ["τὸν" "het"]
+   ["λόγον" "woord"]
+   ["βεβαιοῦντος" "bevestigende"]
+   ["διὰ" "door"]
+   ["τῶν" "de"]
+   ["ἐπακολουθούντων" "volgende"]
+   ["σημείων." "tekenen"]]}}

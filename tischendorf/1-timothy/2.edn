@@ -1,0 +1,232 @@
+{:lang :nl,
+ :book :1-timothy,
+ :chapter 2,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Παρακαλῶ" "Ik vermaan"]
+   ["οὖν" "dan"]
+   ["πρῶτον" "ten eerste"]
+   ["πάντων" "van alles"]
+   ["ποιεῖσθαι" "te doen"]
+   ["δεήσεις," "smekingen"]
+   ["προσευχάς," "gebeden"]
+   ["ἐντεύξεις," "voorbiddingen"]
+   ["εὐχαριστίας," "dankzeggingen"]
+   ["ὑπὲρ" "voor"]
+   ["πάντων" "alle"]
+   ["ἀνθρώπων," "mensen"]],
+  2
+  [["ὑπὲρ" "voor"]
+   ["βασιλέων" "koningen"]
+   ["καὶ" "en"]
+   ["πάντων" "alle"]
+   ["τῶν" "de"]
+   ["ἐν" "in"]
+   ["ὑπεροχῇ" "hoogheid"]
+   ["ὄντων," "zijnde"]
+   ["ἵνα" "opdat"]
+   ["ἤρεμον" "rustig"]
+   ["καὶ" "en"]
+   ["ἡσύχιον" "stil"]
+   ["βίον" "leven"]
+   ["διάγωμεν" "wij doorbrengen"]
+   ["ἐν" "in"]
+   ["πάσῃ" "alle"]
+   ["εὐσεβείᾳ" "godsvrucht"]
+   ["καὶ" "en"]
+   ["σεμνότητι." "waardigheid"]],
+  3
+  [["τοῦτο" "Dit"]
+   ["καλὸν" "goed"]
+   ["καὶ" "en"]
+   ["ἀπόδεκτον" "welgevallig"]
+   ["ἐνώπιον" "voor het aangezicht van"]
+   ["τοῦ" "de"]
+   ["σωτῆρος" "Heiland"]
+   ["ἡμῶν" "onzer"]
+   ["θεοῦ," "Gods"]],
+  4
+  [["ὃς" "die"]
+   ["πάντας" "alle"]
+   ["ἀνθρώπους" "mensen"]
+   ["θέλει" "wil"]
+   ["σωθῆναι" "gered te worden"]
+   ["καὶ" "en"]
+   ["εἰς" "tot"]
+   ["ἐπίγνωσιν" "erkennis"]
+   ["ἀληθείας" "der waarheid"]
+   ["ἐλθεῖν." "te komen"]],
+  5
+  [["εἷς" "Eén"]
+   ["γὰρ" "want"]
+   ["θεός," "God"]
+   ["εἷς" "één"]
+   ["καὶ" "en"]
+   ["μεσίτης" "middelaar"]
+   ["θεοῦ" "Gods"]
+   ["καὶ" "en"]
+   ["ἀνθρώπων," "der mensen"]
+   ["ἄνθρωπος" "de mens"]
+   ["Χριστὸς" "Christus"]
+   ["Ἰησοῦς," "Jezus"]],
+  6
+  [["ὁ" "de"]
+   ["δοὺς" "gegeven hebbende"]
+   ["ἑαυτὸν" "zichzelf"]
+   ["ἀντίλυτρον" "losprijs"]
+   ["ὑπὲρ" "voor"]
+   ["πάντων," "allen"]
+   ["τὸ" "het"]
+   ["μαρτύριον" "getuigenis"]
+   ["καιροῖς" "in de tijden"]
+   ["ἰδίοις·" "eigen"]],
+  7
+  [["εἰς" "tot"]
+   ["ὃ" "welk"]
+   ["ἐτέθην" "ik gesteld ben"]
+   ["ἐγὼ" "ik"]
+   ["κῆρυξ" "verkondiger"]
+   ["καὶ" "en"]
+   ["ἀπόστολος" "apostel"]
+   ["ἀλήθειαν" "waarheid"]
+   ["λέγω," "spreek ik"]
+   ["οὐ" "niet"]
+   ["ψεύδομαι" "lieg ik"]
+   ["διδάσκαλος" "leraar"]
+   ["ἐθνῶν" "der heidenen"]
+   ["ἐν" "in"]
+   ["πίστει" "geloof"]
+   ["καὶ" "en"]
+   ["ἀληθείᾳ." "waarheid"]],
+  8
+  [["Βούλομαι" "Ik wil"]
+   ["οὖν" "dan"]
+   ["προσεύχεσθαι" "bidden"]
+   ["τοὺς" "de"]
+   ["ἄνδρας" "mannen"]
+   ["ἐν" "in"]
+   ["παντὶ" "elke"]
+   ["τόπῳ," "plaats"]
+   ["ἐπαίροντας" "opheffende"]
+   ["ὁσίους" "heilige"]
+   ["χεῖρας" "handen"]
+   ["χωρὶς" "zonder"]
+   ["ὀργῆς" "toorn"]
+   ["καὶ" "en"]
+   ["διαλογισμοῦ·" "twijfelmoedigheid"]],
+  9
+  [["ὡσαύτως" "evenzo"]
+   ["καὶ" "ook"]
+   ["γυναῖκας" "vrouwen"]
+   ["ἐν" "in"]
+   ["καταστολῇ" "kledij"]
+   ["κοσμίῳ" "welgeordende"]
+   ["μετὰ" "met"]
+   ["αἰδοῦς" "schaamte"]
+   ["καὶ" "en"]
+   ["σωφροσύνης" "matigheid"]
+   ["κοσμεῖν" "sieren"]
+   ["ἑαυτάς," "zichzelf"]
+   ["μὴ" "niet"]
+   ["ἐν" "in"]
+   ["πλέγμασιν" "vlechtsels"]
+   ["καὶ" "en"]
+   ["χρυσῷ" "goud"]
+   ["ἢ" "of"]
+   ["μαργαρίταις" "parels"]
+   ["ἢ" "of"]
+   ["ἱματισμῷ" "kleding"]
+   ["πολυτελεῖ," "kostbare"]],
+  10
+  [["ἀλλ'" "maar"]
+   ["ὃ" "wat"]
+   ["πρέπει" "past"]
+   ["γυναιξὶν" "vrouwen"]
+   ["ἐπαγγελλομέναις" "belovende"]
+   ["θεοσέβειαν," "godsvrucht"]
+   ["δι'" "door"]
+   ["ἔργων" "werken"]
+   ["ἀγαθῶν." "goede"]],
+  11
+  [["Γυνὴ" "Een vrouw"]
+   ["ἐν" "in"]
+   ["ἡσυχίᾳ" "stilte"]
+   ["μανθανέτω" "late leren"]
+   ["ἐν" "in"]
+   ["πάσῃ" "alle"]
+   ["ὑποταγῇ·" "onderdanigheid"]],
+  12
+  [["διδάσκειν" "onderwijzen"]
+   ["δὲ" "echt"]
+   ["γυναικὶ" "een vrouw"]
+   ["οὐκ" "niet"]
+   ["ἐπιτρέπω," "sta ik toe"]
+   ["οὐδὲ" "noch"]
+   ["αὐθεντεῖν" "heersen over"]
+   ["ἀνδρός," "van een man"]
+   ["ἀλλ'" "maar"]
+   ["εἶναι" "te zijn"]
+   ["ἐν" "in"]
+   ["ἡσυχίᾳ." "stilheid"]],
+  13
+  [["Ἀδὰμ" "Adam"]
+   ["γὰρ" "want"]
+   ["πρῶτος" "eerst"]
+   ["ἐπλάσθη," "werd gevormd"]
+   ["εἶτα" "daarna"]
+   ["Εὔα·" "Eva"]],
+  14
+  [["καὶ" "en"]
+   ["Ἀδὰμ" "Adam"]
+   ["οὐκ" "niet"]
+   ["ἠπατήθη," "werd bedrogen"]
+   ["ἡ" "de"]
+   ["δὲ" "echt"]
+   ["γυνὴ" "vrouw"]
+   ["ἐξαπατηθεῖσα" "geheel verleid zijnde"]
+   ["ἐν" "in"]
+   ["παραβάσει" "overtreding"]
+   ["γέγονεν," "is gekomen"]],
+  15
+  [["σωθήσεται" "zal behouden worden"]
+   ["δὲ" "echt"]
+   ["διὰ" "door"]
+   ["τῆς" "de"]
+   ["τεκνογονίας," "kinderbaring"]
+   ["ἐὰν" "indien"]
+   ["μείνωσιν" "zij blijven"]
+   ["ἐν" "in"]
+   ["πίστει" "geloof"]
+   ["καὶ" "en"]
+   ["ἀγάπῃ" "liefde"]
+   ["καὶ" "en"]
+   ["ἁγιασμῷ" "heiliging"]
+   ["μετὰ" "met"]
+   ["σωφροσύνης." "bezonnenheid"]]}}

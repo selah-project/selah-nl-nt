@@ -1,0 +1,345 @@
+{:lang :nl,
+ :book :james,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "c461663c4ccac87b028614a6ccaa0192e331b345c7914e645f96d9600600a5a3"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Μὴ" "niet"]
+   ["πολλοὶ" "velen"]
+   ["διδάσκαλοι" "leraren"]
+   ["γίνεσθε," "wordt"]
+   ["ἀδελφοί" "broeders"]
+   ["μου," "mijn"]
+   ["εἰδότες" "wetend"]
+   ["ὅτι" "dat"]
+   ["μεῖζον" "groter"]
+   ["κρίμα" "oordeel"]
+   ["λημψόμεθα." "zullen wij ontvangen"]],
+  2
+  [["πολλὰ" "veel"]
+   ["γὰρ" "want"]
+   ["πταίομεν" "struikelen wij"]
+   ["ἅπαντες." "allen"]
+   ["εἴ" "als"]
+   ["τις" "iemand"]
+   ["ἐν" "in"]
+   ["λόγῳ" "woord"]
+   ["οὐ" "niet"]
+   ["πταίει," "struikelt"]
+   ["οὗτος" "deze"]
+   ["τέλειος" "volmaakt"]
+   ["ἀνήρ," "man"]
+   ["δυνατὸς" "bekwaam"]
+   ["χαλιναγωγῆσαι" "te beteugelen"]
+   ["καὶ" "en"]
+   ["ὅλον" "geheel"]
+   ["τὸ" "het"]
+   ["σῶμα." "lichaam"]],
+  3
+  [["εἰ" "als"]
+   ["δὲ" "nu"]
+   ["τῶν" "van de"]
+   ["ἵππων" "paarden"]
+   ["τοὺς" "de"]
+   ["χαλινοὺς" "bitten"]
+   ["εἰς" "in"]
+   ["τὰ" "de"]
+   ["στόματα" "monden"]
+   ["βάλλομεν" "leggen wij"]
+   ["εἰς" "om"]
+   ["τὸ" "het"]
+   ["πείθεσθαι" "te laten gehoorzamen"]
+   ["αὐτοὺς" "hen"]
+   ["ἡμῖν," "ons"]
+   ["καὶ" "en"]
+   ["ὅλον" "geheel"]
+   ["τὸ" "het"]
+   ["σῶμα" "lichaam"]
+   ["αὐτῶν" "van hen"]
+   ["μετάγομεν." "sturen wij"]],
+  4
+  [["ἰδοὺ" "zie"]
+   ["καὶ" "ook"]
+   ["τὰ" "de"]
+   ["πλοῖα," "schepen"]
+   ["τηλικαῦτα" "zo groot"]
+   ["ὄντα" "zijnde"]
+   ["καὶ" "en"]
+   ["ὑπὸ" "door"]
+   ["ἀνέμων" "winden"]
+   ["σκληρῶν" "harde"]
+   ["ἐλαυνόμενα," "gedreven wordende"]
+   ["μετάγεται" "wordt gestuurd"]
+   ["ὑπὸ" "door"]
+   ["ἐλαχίστου" "allerkleinst"]
+   ["πηδαλίου" "roer"]
+   ["ὅπου" "waarheen"]
+   ["ἡ" "de"]
+   ["ὁρμὴ" "drang"]
+   ["τοῦ" "van de"]
+   ["εὐθύνοντος" "sturende"]
+   ["βούλεται·" "wil"]],
+  5
+  [["οὕτως" "zo"]
+   ["καὶ" "ook"]
+   ["ἡ" "de"]
+   ["γλῶσσα" "tong"]
+   ["μικρὸν" "klein"]
+   ["μέλος" "lichaamsdeel"]
+   ["ἐστὶν" "is"]
+   ["καὶ" "en"]
+   ["μεγάλα" "grote dingen"]
+   ["αὐχεῖ." "roept"]
+   ["ἰδοὺ" "zie"]
+   ["ἡλίκον" "hoe groot"]
+   ["πῦρ" "vuur"]
+   ["ἡλίκην" "hoe groot"]
+   ["ὕλην" "bos"]
+   ["ἀνάπτει·" "steekt aan"]],
+  6
+  [["ἡ" "de"]
+   ["γλῶσσα" "tong"]
+   ["πῦρ," "vuur"]
+   ["ὁ" "de"]
+   ["κόσμος" "wereld"]
+   ["τῆς" "van de"]
+   ["ἀδικίας," "onrechtvaardigheid"]
+   ["ἡ" "de"]
+   ["γλῶσσα" "tong"]
+   ["καθίσταται" "wordt gesteld"]
+   ["ἐν" "in"]
+   ["τοῖς" "de"]
+   ["μέλεσιν" "leden"]
+   ["ἡμῶν," "onzer"]
+   ["ἡ" "de"]
+   ["σπιλοῦσα" "besmettende"]
+   ["ὅλον" "geheel"]
+   ["τὸ" "het"]
+   ["σῶμα" "lichaam"]
+   ["καὶ" "en"]
+   ["φλογίζουσα" "in brand zettende"]
+   ["τὸν" "de"]
+   ["τροχὸν" "wiel"]
+   ["τῆς" "van de"]
+   ["γενέσεως" "geboorte"]
+   ["καὶ" "en"]
+   ["φλογιζομένη" "in brand gestoken wordende"]
+   ["ὑπὸ" "door"]
+   ["τῆς" "de"]
+   ["γεέννης." "hel"]],
+  7
+  [["πᾶσα" "elke"]
+   ["γὰρ" "want"]
+   ["φύσις" "aard"]
+   ["θηρίων" "van wilde dieren"]
+   ["τε" "zowel"]
+   ["καὶ" "als"]
+   ["πετεινῶν" "van vogels"]
+   ["ἑρπετῶν" "van kruipende dieren"]
+   ["τε" "zowel"]
+   ["καὶ" "als"]
+   ["ἐναλίων" "van zeedieren"]
+   ["δαμάζεται" "wordt getemd"]
+   ["καὶ" "en"]
+   ["δεδάμασται" "is getemd"]
+   ["τῇ" "door de"]
+   ["φύσει" "aard"]
+   ["τῇ" "de"]
+   ["ἀνθρωπίνῃ·" "menselijke"]],
+  8
+  [["τὴν" "de"]
+   ["δὲ" "maar"]
+   ["γλῶσσαν" "tong"]
+   ["οὐδεὶς" "niemand"]
+   ["δύναται" "kan"]
+   ["ἀνθρώπων" "van mensen"]
+   ["δαμάσαι·" "temmen"]
+   ["ἀκατάστατον" "onrustig"]
+   ["κακόν," "kwaad"]
+   ["μεστὴ" "vol"]
+   ["ἰοῦ" "gif"]
+   ["θανατηφόρου." "dodelijk"]],
+  9
+  [["ἐν" "in"]
+   ["αὐτῇ" "haar"]
+   ["εὐλογοῦμεν" "zegenen wij"]
+   ["τὸν" "de"]
+   ["κύριον" "Heer"]
+   ["καὶ" "en"]
+   ["πατέρα," "Vader"]
+   ["καὶ" "en"]
+   ["ἐν" "in"]
+   ["αὐτῇ" "haar"]
+   ["καταρώμεθα" "vervloeken wij"]
+   ["τοὺς" "de"]
+   ["ἀνθρώπους" "mensen"]
+   ["τοὺς" "de"]
+   ["καθ'" "naar"]
+   ["ὁμοίωσιν" "gelijkenis"]
+   ["θεοῦ" "van God"]
+   ["γεγονότας·" "geworden"]],
+  10
+  [["ἐκ" "uit"]
+   ["τοῦ" "het"]
+   ["αὐτοῦ" "zelfde"]
+   ["στόματος" "mond"]
+   ["ἐξέρχεται" "komt uit"]
+   ["εὐλογία" "zegen"]
+   ["καὶ" "en"]
+   ["κατάρα." "vloek"]
+   ["οὐ" "niet"]
+   ["χρή," "behoort"]
+   ["ἀδελφοί" "broeders"]
+   ["μου," "mijn"]
+   ["ταῦτα" "deze dingen"]
+   ["οὕτως" "zo"]
+   ["γίνεσθαι." "te geschieden"]],
+  11
+  [["μήτι" "soms"]
+   ["ἡ" "de"]
+   ["πηγὴ" "bron"]
+   ["ἐκ" "uit"]
+   ["τῆς" "dezelfde"]
+   ["αὐτῆς" "van haar"]
+   ["ὀπῆς" "opening"]
+   ["βρύει" "laat opwellen"]
+   ["τὸ" "het"]
+   ["γλυκὺ" "zoete"]
+   ["καὶ" "en"]
+   ["τὸ" "het"]
+   ["πικρόν;" "bittere"]],
+  12
+  [["μὴ" "niet"]
+   ["δύναται," "kan"]
+   ["ἀδελφοί" "broeders"]
+   ["μου," "mijn"]
+   ["συκῆ" "vijgenboom"]
+   ["ἐλαίας" "olijven"]
+   ["ποιῆσαι" "voortbrengen"]
+   ["ἢ" "of"]
+   ["ἄμπελος" "wijnstok"]
+   ["σῦκα;" "vijgen"]
+   ["οὔτε" "noch"]
+   ["ἁλυκὸν" "zout"]
+   ["γλυκὺ" "zoet"]
+   ["ποιῆσαι" "voortbrengen"]
+   ["ὕδωρ." "water"]],
+  13
+  [["τίς" "wie"]
+   ["σοφὸς" "wijs"]
+   ["καὶ" "en"]
+   ["ἐπιστήμων" "kundig"]
+   ["ἐν" "in"]
+   ["ὑμῖν;" "jullie"]
+   ["δειξάτω" "tonie"]
+   ["ἐκ" "uit"]
+   ["τῆς" "de"]
+   ["καλῆς" "goede"]
+   ["ἀναστροφῆς" "wandel"]
+   ["τὰ" "de"]
+   ["ἔργα" "werken"]
+   ["αὐτοῦ" "zijn"]
+   ["ἐν" "in"]
+   ["πραΰτητι" "zachtmoeidigheid"]
+   ["σοφίας." "van wijsheid"]],
+  14
+  [["εἰ" "als"]
+   ["δὲ" "maar"]
+   ["ζῆλον" "naijver"]
+   ["πικρὸν" "bittere"]
+   ["ἔχετε" "hebben jullie"]
+   ["καὶ" "en"]
+   ["ἐριθείαν" "partijzucht"]
+   ["ἐν" "in"]
+   ["τῇ" "de"]
+   ["καρδίᾳ" "hart"]
+   ["ὑμῶν," "jullie"]
+   ["μὴ" "niet"]
+   ["κατακαυχᾶσθε" "roemt"]
+   ["τῆς" "van de"]
+   ["ἀληθείας" "waarheid"]
+   ["καὶ" "en"]
+   ["ψεύδεσθε." "liegt"]],
+  15
+  [["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["αὕτη" "deze"]
+   ["ἡ" "de"]
+   ["σοφία" "wijsheid"]
+   ["ἄνωθεν" "van boven"]
+   ["κατερχομένη," "neerdaalt"]
+   ["ἀλλὰ" "maar"]
+   ["ἐπίγειος," "aards"]
+   ["ψυχική," "zielsgewoon"]
+   ["δαιμονιώδης·" "duivels"]],
+  16
+  [["ὅπου" "waar"]
+   ["γὰρ" "immers"]
+   ["ζῆλος" "naijver"]
+   ["καὶ" "en"]
+   ["ἐριθεία," "partijzucht"]
+   ["ἐκεῖ" "daar"]
+   ["ἀκαταστασία" "wanorde"]
+   ["καὶ" "en"]
+   ["πᾶν" "alle"]
+   ["φαῦλον" "slechte"]
+   ["πρᾶγμα." "praktijk"]],
+  17
+  [["ἡ" "de"]
+   ["δὲ" "maar"]
+   ["ἄνωθεν" "van boven"]
+   ["σοφία" "wijsheid"]
+   ["πρῶτον" "ten eerste"]
+   ["μὲν" "wel"]
+   ["ἁγνή" "zuiver"]
+   ["ἐστιν," "is"]
+   ["ἔπειτα" "vervolgens"]
+   ["εἰρηνική," "vreedzaam"]
+   ["ἐπιεικής," "gansch mild"]
+   ["εὐπειθής," "gehoorzaam"]
+   ["μεστὴ" "vol"]
+   ["ἐλέους" "barmhartigheid"]
+   ["καὶ" "en"]
+   ["καρπῶν" "vruchten"]
+   ["ἀγαθῶν," "goede"]
+   ["ἀδιάκριτος," "onpartijdig"]
+   ["ἀνυπόκριτος·" "onverbloemd"]],
+  18
+  [["καρπὸς" "vrucht"]
+   ["δὲ" "maar"]
+   ["δικαιοσύνης" "van gerechtigheid"]
+   ["ἐν" "in"]
+   ["εἰρήνῃ" "vrede"]
+   ["σπείρεται" "wordt gezaaid"]
+   ["τοῖς" "voor de"]
+   ["ποιοῦσιν" "makende"]
+   ["εἰρήνην." "vrede"]]}}

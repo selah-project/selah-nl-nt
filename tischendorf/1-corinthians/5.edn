@@ -1,0 +1,263 @@
+{:lang :nl,
+ :book :1-corinthians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὅλως" "helemaal"]
+   ["ἀκούεται" "wordt gehoord"]
+   ["ἐν" "in"]
+   ["ὑμῖν" "jullie"]
+   ["πορνεία," "ontucht"]
+   ["καὶ" "en"]
+   ["τοιαύτη" "zulke"]
+   ["πορνεία" "ontucht"]
+   ["ἥτις" "zoals"]
+   ["οὐδὲ" "niet eens"]
+   ["ἐν" "onder"]
+   ["τοῖς" "de"]
+   ["ἔθνεσιν," "volken"]
+   ["ὥστε" "zodat"]
+   ["γυναῖκά" "een vrouw"]
+   ["τινα" "een of andere"]
+   ["τοῦ" "van de"]
+   ["πατρὸς" "vader"]
+   ["ἔχειν." "te hebben"]],
+  2
+  [["καὶ" "en"]
+   ["ὑμεῖς" "jullie"]
+   ["πεφυσιωμένοι" "opgeblazen"]
+   ["ἐστέ," "zijn"]
+   ["καὶ" "en"]
+   ["οὐχὶ" "namelijk niet"]
+   ["μᾶλλον" "eerder"]
+   ["ἐπενθήσατε," "hebben jullie bedroefd"]
+   ["ἵνα" "opdat"]
+   ["ἀρθῇ" "weggenomen wordt"]
+   ["ἐκ" "uit"]
+   ["μέσου" "het midden"]
+   ["ὑμῶν" "van jullie"]
+   ["ὁ" "de"]
+   ["τὸ" "het"]
+   ["ἔργον" "werk"]
+   ["τοῦτο" "dit"]
+   ["πράξας;" "begaan hebbende"]],
+  3
+  [["ἐγὼ" "ik"]
+   ["μὲν" "wel"]
+   ["γάρ," "want"]
+   ["ἀπὼν" "afwezig"]
+   ["τῷ" "het"]
+   ["σώματι" "lichaam"]
+   ["παρὼν" "aanwezig"]
+   ["δὲ" "maar"]
+   ["τῷ" "de"]
+   ["πνεύματι," "geest"]
+   ["ἤδη" "reeds"]
+   ["κέκρικα" "heb ik geoordeeld"]
+   ["ὡς" "zoals"]
+   ["παρὼν" "aanwezig"]
+   ["τὸν" "de"]
+   ["οὕτως" "zo"]
+   ["τοῦτο" "dit"]
+   ["κατεργασάμενον" "bedoeld hebbende"]],
+  4
+  [["ἐν" "in"]
+   ["τῷ" "de"]
+   ["ὀνόματι" "naam"]
+   ["τοῦ" "van de"]
+   ["κυρίου" "Heer"]
+   ["Ἰησοῦ," "Jezus"]
+   ["συναχθέντων" "samengekomen zijnde"]
+   ["ὑμῶν" "van jullie"]
+   ["καὶ" "en"]
+   ["τοῦ" "de"]
+   ["ἐμοῦ" "mijn"]
+   ["πνεύματος" "geest"]
+   ["σὺν" "met"]
+   ["τῇ" "de"]
+   ["δυνάμει" "kracht"]
+   ["τοῦ" "van de"]
+   ["κυρίου" "Heer"]
+   ["ἡμῶν" "onze"]
+   ["Ἰησοῦ," "Jezus"]],
+  5
+  [["παραδοῦναι" "over te leveren"]
+   ["τὸν" "de"]
+   ["τοιοῦτον" "zulke"]
+   ["τῷ" "de"]
+   ["σατανᾷ" "satan"]
+   ["εἰς" "tot"]
+   ["ὄλεθρον" "verderf"]
+   ["τῆς" "van de"]
+   ["σαρκός," "vlees"]
+   ["ἵνα" "opdat"]
+   ["τὸ" "de"]
+   ["πνεῦμα" "geest"]
+   ["σωθῇ" "gered wordt"]
+   ["ἐν" "op"]
+   ["τῇ" "de"]
+   ["ἡμέρᾳ" "dag"]
+   ["τοῦ" "van de"]
+   ["κυρίου" "Heer"]
+   ["Ἰησοῦ." "Jezus"]],
+  6
+  [["Οὐ" "niet"]
+   ["καλὸν" "goed"]
+   ["τὸ" "het"]
+   ["καύχημα" "roemen"]
+   ["ὑμῶν." "van jullie"]
+   ["οὐκ" "niet"]
+   ["οἴδατε" "weten jullie"]
+   ["ὅτι" "dat"]
+   ["μικρὰ" "klein"]
+   ["ζύμη" "zuurdeeg"]
+   ["ὅλον" "het hele"]
+   ["τὸ" "de"]
+   ["φύραμα" "deeg"]
+   ["ζυμοῖ;" "doet gisten"]],
+  7
+  [["ἐκκαθάρατε" "zuivert"]
+   ["τὴν" "de"]
+   ["παλαιὰν" "oude"]
+   ["ζύμην," "zuurdeeg"]
+   ["ἵνα" "opdat"]
+   ["ἦτε" "jullie zijn"]
+   ["νέον" "nieuw"]
+   ["φύραμα," "deeg"]
+   ["καθώς" "zoals"]
+   ["ἐστε" "zijn jullie"]
+   ["ἄζυμοι·" "ongedesemd"]
+   ["καὶ" "want"]
+   ["γὰρ" "ook"]
+   ["τὸ" "het"]
+   ["πάσχα" "pascha"]
+   ["ἡμῶν" "onze"]
+   ["ἐτύθη" "is geslacht"]
+   ["Χριστός·" "Christus"]],
+  8
+  [["ὥστε" "zullen wij dus"]
+   ["ἑορτάζωμεν," "feest vieren"]
+   ["μὴ" "niet"]
+   ["ἐν" "met"]
+   ["ζύμῃ" "zuurdeeg"]
+   ["παλαιᾷ" "oud"]
+   ["μηδὲ" "noch"]
+   ["ἐν" "met"]
+   ["ζύμῃ" "zuurdeeg"]
+   ["κακίας" "van slechtigheid"]
+   ["καὶ" "en"]
+   ["πονηρίας," "van boosheid"]
+   ["ἀλλ'" "maar"]
+   ["ἐν" "met"]
+   ["ἀζύμοις" "ongedesemde"]
+   ["εἰλικρινίας" "van reinheid"]
+   ["καὶ" "en"]
+   ["ἀληθείας." "van waarheid"]],
+  9
+  [["Ἔγραψα" "ik schreef"]
+   ["ὑμῖν" "jullie"]
+   ["ἐν" "in"]
+   ["τῇ" "de"]
+   ["ἐπιστολῇ" "brief"]
+   ["μὴ" "niet"]
+   ["συναναμίγνυσθαι" "omgang te hebben met"]
+   ["πόρνοις," "hoereerders"]],
+  10
+  [["οὐ" "niet"]
+   ["πάντως" "in elk geval"]
+   ["τοῖς" "de"]
+   ["πόρνοις" "hoereerders"]
+   ["τοῦ" "van de"]
+   ["κόσμου" "wereld"]
+   ["τούτου" "deze"]
+   ["ἢ" "of"]
+   ["τοῖς" "de"]
+   ["πλεονέκταις" "geldgierzigen"]
+   ["καὶ" "en"]
+   ["ἅρπαξιν" "rovers"]
+   ["ἢ" "of"]
+   ["εἰδωλολάτραις," "afgodendienaars"]
+   ["ἐπεὶ" "anders namelijk"]
+   ["ὠφείλετε" "moest je"]
+   ["ἄρα" "dan immers"]
+   ["ἐκ" "uit"]
+   ["τοῦ" "de"]
+   ["κόσμου" "wereld"]
+   ["ἐξελθεῖν." "weggaan"]],
+  11
+  [["νυνὶ" "nu"]
+   ["δὲ" "maar"]
+   ["ἔγραψα" "schreef ik"]
+   ["ὑμῖν" "jullie"]
+   ["μὴ" "niet"]
+   ["συναναμίγνυσθαι" "omgang te hebben met"]
+   ["ἐάν" "indien"]
+   ["τις" "iemand"]
+   ["ἀδελφὸς" "broeder"]
+   ["ὀνομαζόμενος" "genaamd"]
+   ["ᾖ" "is"]
+   ["πόρνος" "hoereerder"]
+   ["ἢ" "of"]
+   ["πλεονέκτης" "geldgierige"]
+   ["ἢ" "of"]
+   ["εἰδωλολάτρης" "afgodendienaar"]
+   ["ἢ" "of"]
+   ["λοίδορος" "scheldenaar"]
+   ["ἢ" "of"]
+   ["μέθυσος" "dronkaard"]
+   ["ἢ" "of"]
+   ["ἅρπαξ," "rover"]
+   ["τῷ" "de"]
+   ["τοιούτῳ" "zulke"]
+   ["μηδὲ" "ook niet"]
+   ["συνεσθίειν." "samen te eten met"]],
+  12
+  [["τί" "wat"]
+   ["γάρ" "immers"]
+   ["μοι" "mij"]
+   ["τοὺς" "de"]
+   ["ἔξω" "buitenstaanders"]
+   ["κρίνειν;" "te oordelen"]
+   ["οὐχὶ" "is het soms niet"]
+   ["τοὺς" "de"]
+   ["ἔσω" "binnenstaanders"]
+   ["ὑμεῖς" "jullie"]
+   ["κρίνετε;" "oordelen"]],
+  13
+  [["τοὺς" "de"]
+   ["δὲ" "maar"]
+   ["ἔξω" "buitenstaanders"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["κρινεῖ." "zal oordelen"]
+   ["ἐξάρατε" "verwijdert"]
+   ["τὸν" "de"]
+   ["πονηρὸν" "boze"]
+   ["ἐξ" "uit"]
+   ["ὑμῶν" "jullie"]
+   ["αὐτῶν." "midden"]]}}

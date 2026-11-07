@@ -1,0 +1,507 @@
+{:lang :nl,
+ :book :romans,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "1943759840a3e46c31c41a3bb84cc11618092ec5d4f644250fb514acddb8380a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z",
+  20 "2026-10-10T18:48:31.672440508Z",
+  21 "2026-10-10T18:48:31.672440508Z",
+  22 "2026-10-10T18:48:31.672440508Z",
+  23 "2026-10-10T18:48:31.672440508Z",
+  24 "2026-10-10T18:48:31.672440508Z",
+  25 "2026-10-10T18:48:31.672440508Z",
+  26 "2026-10-10T18:48:31.672440508Z",
+  27 "2026-10-10T18:48:31.672440508Z",
+  28 "2026-10-10T18:48:31.672440508Z",
+  29 "2026-10-10T18:48:31.672440508Z",
+  30 "2026-10-10T18:48:31.672440508Z",
+  31 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Τί" "wat"]
+   ["οὖν" "dan"]
+   ["τὸ" "het"]
+   ["περισσὸν" "voorrecht"]
+   ["τοῦ" "van de"]
+   ["Ἰουδαίου," "Jood"]
+   ["ἢ" "of"]
+   ["τίς" "wat"]
+   ["ἡ" "de"]
+   ["ὠφέλεια" "nut"]
+   ["τῆς" "van de"]
+   ["περιτομῆς;" "besnijdenis"]],
+  2
+  [["πολὺ" "veel"]
+   ["κατὰ" "in"]
+   ["πάντα" "alle"]
+   ["τρόπον." "opzicht"]
+   ["πρῶτον" "ten eerste"]
+   ["μὲν" "immers"]
+   ["γὰρ" "want"]
+   ["ὅτι" "dat"]
+   ["ἐπιστεύθησαν" "hen zijn toevertrouwd"]
+   ["τὰ" "de"]
+   ["λόγια" "woorden"]
+   ["τοῦ" "van de"]
+   ["θεοῦ." "God"]],
+  3
+  [["τί" "wat"]
+   ["γὰρ" "want"]
+   ["εἰ" "als"]
+   ["ἠπίστησάν" "sommigen ontrouw zijn geweest"]
+   ["τινες;" "sommigen"]
+   ["μὴ" "zou"]
+   ["ἡ" "de"]
+   ["ἀπιστία" "ongeloof"]
+   ["αὐτῶν" "hun"]
+   ["τὴν" "het"]
+   ["πίστιν" "geloof"]
+   ["τοῦ" "van de"]
+   ["θεοῦ" "God"]
+   ["καταργήσει;" "tenietdoen"]],
+  4
+  [["μὴ" "geenszins"]
+   ["γένοιτο·" "moge het niet gebeuren"]
+   ["γινέσθω" "worde"]
+   ["δὲ" "maar"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["ἀληθής," "waarachtig"]
+   ["πᾶς" "elke"]
+   ["δὲ" "maar"]
+   ["ἄνθρωπος" "mens"]
+   ["ψεύστης," "leugenaar"]
+   ["καθάπερ" "precies zoals"]
+   ["γέγραπται," "er geschreven staat"]
+   ["ὅπως" "opdat"]
+   ["ἂν" "ook"]
+   ["δικαιωθῇς" "gij gerechtvaardigd wordt"]
+   ["ἐν" "in"]
+   ["τοῖς" "de"]
+   ["λόγοις" "woorden"]
+   ["σου" "u"]
+   ["καὶ" "en"]
+   ["νικήσεις" "gij zult overwinnen"]
+   ["ἐν" "wanneer"]
+   ["τῷ" "het"]
+   ["κρίνεσθαί" "geoordeeld wordt"]
+   ["σε." "u"]],
+  5
+  [["εἰ" "if"]
+   ["δὲ" "maar"]
+   ["ἡ" "de"]
+   ["ἀδικία" "ongerechtigheid"]
+   ["ἡμῶν" "onze"]
+   ["θεοῦ" "Gods"]
+   ["δικαιοσύνην" "gerechtigheid"]
+   ["συνίστησιν," "bewijst"]
+   ["τί" "wat"]
+   ["ἐροῦμεν;" "zullen wij zeggen"]
+   ["μὴ" "zou"]
+   ["ἄδικος" "onrechtvaardig"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["ὁ" "die"]
+   ["ἐπιφέρων" "de toorn brengt"]
+   ["τὴν" "de"]
+   ["ὀργήν;" "toorn"]
+   ["κατὰ" "tegen"]
+   ["ἄνθρωπον" "mens"]
+   ["λέγω." "ik spreek"]],
+  6
+  [["μὴ" "geenszins"]
+   ["γένοιτο·" "moge het niet gebeuren"]
+   ["ἐπεὶ" "anders"]
+   ["πῶς" "hoe"]
+   ["κρινεῖ" "zal Hij oordelen"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["τὸν" "de"]
+   ["κόσμον;" "wereld"]],
+  7
+  [["εἰ" "als"]
+   ["δὲ" "maar"]
+   ["ἡ" "de"]
+   ["ἀλήθεια" "waarheid"]
+   ["τοῦ" "van de"]
+   ["θεοῦ" "God"]
+   ["ἐν" "in"]
+   ["τῷ" "het"]
+   ["ἐμῷ" "mijn"]
+   ["ψεύσματι" "leugen"]
+   ["ἐπερίσσευσεν" "is overvloedig geworden"]
+   ["εἰς" "tot"]
+   ["τὴν" "de"]
+   ["δόξαν" "heerlijkheid"]
+   ["αὐτοῦ," "van hem"]
+   ["τί" "waarom"]
+   ["ἔτι" "nog"]
+   ["κἀγὼ" "en ik"]
+   ["ὡς" "als"]
+   ["ἁμαρτωλὸς" "zondaar"]
+   ["κρίνομαι;" "word ik geoordeeld"]],
+  8
+  [["καὶ" "en"]
+   ["μὴ" "zou"]
+   ["καθὼς" "zoals"]
+   ["βλασφημούμεθα" "wij gelasterd worden"]
+   ["καὶ" "en"]
+   ["καθώς" "zoals"]
+   ["φασίν" "zeggen sommigen"]
+   ["τινες" "sommigen"]
+   ["ἡμᾶς" "ons"]
+   ["λέγειν" "te zeggen"]
+   ["ὅτι" "dat"]
+   ["ποιήσωμεν" "wij zouden doen"]
+   ["τὰ" "de"]
+   ["κακὰ" "kwade dingen"]
+   ["ἵνα" "opdat"]
+   ["ἔλθῃ" "kome"]
+   ["τὰ" "de"]
+   ["ἀγαθά;" "goede dingen"]
+   ["ὧν" "van wie"]
+   ["τὸ" "het"]
+   ["κρίμα" "oordeel"]
+   ["ἔνδικόν" "rechtvaardig"]
+   ["ἐστιν." "is"]],
+  9
+  [["Τί" "wat"]
+   ["οὖν;" "dan"]
+   ["προεχόμεθα;" "trekken wij voor"]
+   ["οὐ" "niet"]
+   ["πάντως," "in elk geval"]
+   ["προῃτιασάμεθα" "hebben wij tevoren beschuldigd"]
+   ["γὰρ" "want"]
+   ["Ἰουδαίους" "Joden"]
+   ["τε" "zowel"]
+   ["καὶ" "als"]
+   ["Ἕλληνας" "Grieken"]
+   ["πάντας" "allen"]
+   ["ὑφ'" "onder"]
+   ["ἁμαρτίαν" "zonde"]
+   ["εἶναι," "te zijn"]],
+  10
+  [["καθὼς" "gelijk"]
+   ["γέγραπται" "er staat geschreven"]
+   ["ὅτι" "dat"]
+   ["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["δίκαιος" "rechtvaardige"]
+   ["οὐδὲ" "noch"]
+   ["εἷς," "één"]],
+  11
+  [["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["ὁ" "de"]
+   ["συνίων," "verstandige"]
+   ["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["ὁ" "de"]
+   ["ἐκζητῶν" "zoekende"]
+   ["τὸν" "de"]
+   ["θεόν." "God"]],
+  12
+  [["πάντες" "allen"]
+   ["ἐξέκλιναν," "zij zijn afgeweken"]
+   ["ἅμα" "tegelijk"]
+   ["ἠχρεώθησαν·" "zij zijn onnut geworden"]
+   ["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["ὁ" "de"]
+   ["ποιῶν" "doende"]
+   ["χρηστότητα," "goedheid"]
+   ["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["ἕως" "tot"]
+   ["ἑνός." "één"]],
+  13
+  [["τάφος" "graf"]
+   ["ἀνεῳγμένος" "geopend"]
+   ["ὁ" "de"]
+   ["λάρυγξ" "keel"]
+   ["αὐτῶν," "van hen"]
+   ["ταῖς" "de"]
+   ["γλώσσαις" "tongen"]
+   ["αὐτῶν" "van hen"]
+   ["ἐδολιοῦσαν," "zij bedrogen"]
+   ["ἰὸς" "gif"]
+   ["ἀσπίδων" "van adders"]
+   ["ὑπὸ" "onder"]
+   ["τὰ" "de"]
+   ["χείλη" "lippen"]
+   ["αὐτῶν," "van hen"]],
+  14
+  [["ὧν" "van wie"]
+   ["τὸ" "het"]
+   ["στόμα" "mond"]
+   ["ἀρᾶς" "van vloek"]
+   ["καὶ" "en"]
+   ["πικρίας" "bitterheid"]
+   ["γέμει·" "is vol"]],
+  15
+  [["ὀξεῖς" "snel"]
+   ["οἱ" "de"]
+   ["πόδες" "voeten"]
+   ["αὐτῶν" "van hen"]
+   ["ἐκχέαι" "om uit te storten"]
+   ["αἷμα," "bloed"]],
+  16
+  [["σύντριμμα" "verwoesting"]
+   ["καὶ" "en"]
+   ["ταλαιπωρία" "ellende"]
+   ["ἐν" "in"]
+   ["ταῖς" "de"]
+   ["ὁδοῖς" "wegen"]
+   ["αὐτῶν," "van hen"]],
+  17
+  [["καὶ" "en"]
+   ["ὁδὸν" "weg"]
+   ["εἰρήνης" "van vrede"]
+   ["οὐκ" "niet"]
+   ["ἔγνωσαν." "hebben zij gekend"]],
+  18
+  [["οὐκ" "niet"]
+   ["ἔστιν" "is"]
+   ["φόβος" "vrees"]
+   ["θεοῦ" "van God"]
+   ["ἀπέναντι" "tegenover"]
+   ["τῶν" "de"]
+   ["ὀφθαλμῶν" "ogen"]
+   ["αὐτῶν." "van hen"]],
+  19
+  [["οἴδαμεν" "wij weten"]
+   ["δὲ" "maar"]
+   ["ὅτι" "dat"]
+   ["ὅσα" "alles wat"]
+   ["ὁ" "de"]
+   ["νόμος" "wet"]
+   ["λέγει" "zegt"]
+   ["τοῖς" "aan"]
+   ["ἐν" "in"]
+   ["τῷ" "de"]
+   ["νόμῳ" "wet"]
+   ["λαλεῖ," "hij spreekt"]
+   ["ἵνα" "opdat"]
+   ["πᾶν" "elke"]
+   ["στόμα" "mond"]
+   ["φραγῇ" "gesloten worde"]
+   ["καὶ" "en"]
+   ["ὑπόδικος" "schuldig"]
+   ["γένηται" "worde"]
+   ["πᾶς" "alle"]
+   ["ὁ" "de"]
+   ["κόσμος" "wereld"]
+   ["τῷ" "aan"]
+   ["θεῷ·" "God"]],
+  20
+  [["διότι" "daarom"]
+   ["ἐξ" "uit"]
+   ["ἔργων" "werken"]
+   ["νόμου" "van wet"]
+   ["οὐ" "niet"]
+   ["δικαιωθήσεται" "zal gerechtvaardigd worden"]
+   ["πᾶσα" "alle"]
+   ["σὰρξ" "vlees"]
+   ["ἐνώπιον" "voor"]
+   ["αὐτοῦ," "hem"]
+   ["διὰ" "door"]
+   ["γὰρ" "want"]
+   ["νόμου" "van wet"]
+   ["ἐπίγνωσις" "kennis"]
+   ["ἁμαρτίας." "van zonde"]],
+  21
+  [["Νυνὶ" "nu"]
+   ["δὲ" "maar"]
+   ["χωρὶς" "zonder"]
+   ["νόμου" "wet"]
+   ["δικαιοσύνη" "rechtvaardigheid"]
+   ["θεοῦ" "van God"]
+   ["πεφανέρωται," "is geopenbaard"]
+   ["μαρτυρουμένη" "betuigd"]
+   ["ὑπὸ" "door"]
+   ["τοῦ" "de"]
+   ["νόμου" "wet"]
+   ["καὶ" "en"]
+   ["τῶν" "de"]
+   ["προφητῶν," "profeten"]],
+  22
+  [["δικαιοσύνη" "rechtvaardigheid"]
+   ["δὲ" "maar"]
+   ["θεοῦ" "van God"]
+   ["διὰ" "door"]
+   ["πίστεως" "geloof"]
+   ["Ἰησοῦ" "van Jezus"]
+   ["Χριστοῦ," "Christus"]
+   ["εἰς" "tot"]
+   ["πάντας" "allen"]
+   ["τοὺς" "de"]
+   ["πιστεύοντας·" "gelovenden"]
+   ["οὐ" "niet"]
+   ["γάρ" "want"]
+   ["ἐστιν" "is er"]
+   ["διαστολή·" "onderscheid"]],
+  23
+  [["πάντες" "allen"]
+   ["γὰρ" "want"]
+   ["ἥμαρτον" "zondigden zij"]
+   ["καὶ" "en"]
+   ["ὑστεροῦνται" "dwingen zij tekort"]
+   ["τῆς" "de"]
+   ["δόξης" "heerlijkheid"]
+   ["τοῦ" "van de"]
+   ["θεοῦ," "God"]],
+  24
+  [["δικαιούμενοι" "gerechtvaardigd wordende"]
+   ["δωρεὰν" "gratis"]
+   ["τῇ" "door de"]
+   ["αὐτοῦ" "van hem"]
+   ["χάριτι" "genade"]
+   ["διὰ" "door"]
+   ["τῆς" "de"]
+   ["ἀπολυτρώσεως" "verlossing"]
+   ["τῆς" "de"]
+   ["ἐν" "in"]
+   ["Χριστῷ" "Christus"]
+   ["Ἰησοῦ·" "Jezus"]],
+  25
+  [["ὃν" "dien"]
+   ["προέθετο" "stelde hij openbaar"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["ἱλαστήριον" "verzoeningsplaat"]
+   ["διὰ" "door"]
+   ["πίστεως" "geloof"]
+   ["ἐν" "in"]
+   ["τῷ" "het"]
+   ["αὐτοῦ" "van hem"]
+   ["αἵματι" "bloed"]
+   ["εἰς" "tot"]
+   ["ἔνδειξιν" "bewijs"]
+   ["τῆς" "van de"]
+   ["δικαιοσύνης" "rechtvaardigheid"]
+   ["αὐτοῦ" "van hem"]
+   ["διὰ" "wegens"]
+   ["τὴν" "de"]
+   ["πάρεσιν" "voorbijgang"]
+   ["τῶν" "van de"]
+   ["προγεγονότων" "vooraf gebeurde"]
+   ["ἁμαρτημάτων" "zonden"]],
+  26
+  [["ἐν" "in"]
+   ["τῇ" "de"]
+   ["ἀνοχῇ" "verdraagzaamheid"]
+   ["τοῦ" "van de"]
+   ["θεοῦ," "God"]
+   ["πρὸς" "tot"]
+   ["τὴν" "de"]
+   ["ἔνδειξιν" "bewijs"]
+   ["τῆς" "van de"]
+   ["δικαιοσύνης" "rechtvaardigheid"]
+   ["αὐτοῦ" "van hem"]
+   ["ἐν" "in"]
+   ["τῷ" "de"]
+   ["νῦν" "nu"]
+   ["καιρῷ," "tijd"]
+   ["εἰς" "tot"]
+   ["τὸ" "het"]
+   ["εἶναι" "zijn"]
+   ["αὐτὸν" "hemzelf"]
+   ["δίκαιον" "rechtvaardige"]
+   ["καὶ" "en"]
+   ["δικαιοῦντα" "rechtvaardig makende"]
+   ["τὸν" "degene"]
+   ["ἐκ" "uit"]
+   ["πίστεως" "geloof"]
+   ["Ἰησοῦ." "van Jezus"]],
+  27
+  [["Ποῦ" "waar"]
+   ["οὖν" "dan"]
+   ["ἡ" "de"]
+   ["καύχησις;" "roem"]
+   ["ἐξεκλείσθη." "is uitgesloten"]
+   ["διὰ" "door"]
+   ["ποίου" "wat voor"]
+   ["νόμου;" "wet"]
+   ["τῶν" "van de"]
+   ["ἔργων;" "werken"]
+   ["οὐχί," "welnee"]
+   ["ἀλλὰ" "maar"]
+   ["διὰ" "door"]
+   ["νόμου" "wet"]
+   ["πίστεως." "van geloof"]],
+  28
+  [["λογιζόμεθα" "wij achten"]
+   ["γὰρ" "want"]
+   ["δικαιοῦσθαι" "gerechtvaardigd te worden"]
+   ["πίστει" "door geloof"]
+   ["ἄνθρωπον" "een mens"]
+   ["χωρὶς" "zonder"]
+   ["ἔργων" "werken"]
+   ["νόμου." "wet"]],
+  29
+  [["ἢ" "of"]
+   ["Ἰουδαίων" "van Joden"]
+   ["ὁ" "de"]
+   ["θεὸς" "God"]
+   ["μόνον;" "alleen"]
+   ["οὐχὶ" "wellicht niet"]
+   ["καὶ" "ook"]
+   ["ἐθνῶν;" "van heidenen"]
+   ["ναὶ" "ja"]
+   ["καὶ" "ook"]
+   ["ἐθνῶν," "van heidenen"]],
+  30
+  [["εἴπερ" "immers als"]
+   ["εἷς" "een"]
+   ["ὁ" "de"]
+   ["θεός," "God"]
+   ["ὃς" "die"]
+   ["δικαιώσει" "zal rechtvaardigen"]
+   ["περιτομὴν" "besnijdenis"]
+   ["ἐκ" "uit"]
+   ["πίστεως" "geloof"]
+   ["καὶ" "en"]
+   ["ἀκροβυστίαν" "voorhuid"]
+   ["διὰ" "door"]
+   ["τῆς" "de"]
+   ["πίστεως." "geloof"]],
+  31
+  [["νόμον" "wet"]
+   ["οὖν" "dan"]
+   ["καταργοῦμεν" "heffen wij op"]
+   ["διὰ" "door"]
+   ["τῆς" "de"]
+   ["πίστεως;" "geloof"]
+   ["μὴ" "geenszins"]
+   ["γένοιτο," "moge het gebeuren"]
+   ["ἀλλὰ" "maar"]
+   ["νόμον" "wet"]
+   ["ἱστάνομεν." "richten wij op"]]}}
